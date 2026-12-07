@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "id": "patch-cnn-baseline",
+      "name": "Patch CNN 1.0 · baseline",
+      "targets": [
+        {
+          "id": "macos-arm64-cpu",
+          "name": "Measured Apple Silicon CPU",
+          "artifacts": {
+            "model": "41738947f078a111b57007e69d9f6566fd5419290e1f07fd6c8ed440f084c433",
+            "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+            "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+            "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+          }
+        }
+      ],
+      "rules": [
+        {
+          "id": "tail-latency",
+          "name": "Inference p95 upper bound",
+          "device": "macos-arm64-cpu",
+          "test": "profile-patch-cpu",
+          "testVersion": "onnx-cpu-v1",
+          "policyVersion": "patch-qos-v1",
+          "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+          "unit": "ms",
+          "statistic": "p95",
+          "op": "lte",
+          "threshold": 4,
+          "minSamples": 300,
+          "maxAgeHours": 2160,
+          "mandatory": true,
+          "weight": 1
+        },
+        {
+          "id": "score-drift",
+          "name": "Maximum normalized output drift",
+          "device": "macos-arm64-cpu",
+          "test": "profile-patch-cpu",
+          "testVersion": "onnx-cpu-v1",
+          "policyVersion": "patch-qos-v1",
+          "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+          "unit": "ratio",
+          "statistic": "max",
+          "op": "lte",
+          "threshold": 0.00001,
+          "minSamples": 300,
+          "maxAgeHours": 2160,
+          "mandatory": true,
+          "weight": 1
+        }
+      ],
+      "tests": [
+        {
+          "id": "profile-patch-cpu",
+          "name": "Repeat CPU profiling and compare scores",
+          "minutes": 2,
+          "covers": [
+            "tail-latency",
+            "score-drift"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patch-cnn-regression",
+      "name": "Patch CNN 1.1 · redundant export",
+      "targets": [
+        {
+          "id": "macos-arm64-cpu",
+          "name": "Measured Apple Silicon CPU",
+          "artifacts": {
+            "model": "7798dfea36557b15d466614b661b680c48a93091877ad41f8f7aa5a42f18cca6",
+            "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+            "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+            "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+          }
+        }
+      ],
+      "rules": [
+        {
+          "id": "tail-latency",
+          "name": "Inference p95 upper bound",
+          "device": "macos-arm64-cpu",
+          "test": "profile-patch-cpu",
+          "testVersion": "onnx-cpu-v1",
+          "policyVersion": "patch-qos-v1",
+          "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+          "unit": "ms",
+          "statistic": "p95",
+          "op": "lte",
+          "threshold": 4,
+          "minSamples": 300,
+          "maxAgeHours": 2160,
+          "mandatory": true,
+          "weight": 1
+        },
+        {
+          "id": "score-drift",
+          "name": "Maximum normalized output drift",
+          "device": "macos-arm64-cpu",
+          "test": "profile-patch-cpu",
+          "testVersion": "onnx-cpu-v1",
+          "policyVersion": "patch-qos-v1",
+          "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+          "unit": "ratio",
+          "statistic": "max",
+          "op": "lte",
+          "threshold": 0.00001,
+          "minSamples": 300,
+          "maxAgeHours": 2160,
+          "mandatory": true,
+          "weight": 1
+        }
+      ],
+      "tests": [
+        {
+          "id": "profile-patch-cpu",
+          "name": "Repeat CPU profiling and compare scores",
+          "minutes": 2,
+          "covers": [
+            "tail-latency",
+            "score-drift"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patch-cnn-corrected",
+      "name": "Patch CNN 1.2 · corrected export",
+      "targets": [
+        {
+          "id": "macos-arm64-cpu",
+          "name": "Measured Apple Silicon CPU",
+          "artifacts": {
+            "model": "cf290e6aedb919bf222fecf04530acda07e1d9bedd52400399674546dd161c4e",
+            "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+            "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+            "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+          }
+        }
+      ],
+      "rules": [
+        {
+          "id": "tail-latency",
+          "name": "Inference p95 upper bound",
+          "device": "macos-arm64-cpu",
+          "test": "profile-patch-cpu",
+          "testVersion": "onnx-cpu-v1",
+          "policyVersion": "patch-qos-v1",
+          "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+          "unit": "ms",
+          "statistic": "p95",
+          "op": "lte",
+          "threshold": 4,
+          "minSamples": 300,
+          "maxAgeHours": 2160,
+          "mandatory": true,
+          "weight": 1
+        },
+        {
+          "id": "score-drift",
+          "name": "Maximum normalized output drift",
+          "device": "macos-arm64-cpu",
+          "test": "profile-patch-cpu",
+          "testVersion": "onnx-cpu-v1",
+          "policyVersion": "patch-qos-v1",
+          "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+          "unit": "ratio",
+          "statistic": "max",
+          "op": "lte",
+          "threshold": 0.00001,
+          "minSamples": 300,
+          "maxAgeHours": 2160,
+          "mandatory": true,
+          "weight": 1
+        }
+      ],
+      "tests": [
+        {
+          "id": "profile-patch-cpu",
+          "name": "Repeat CPU profiling and compare scores",
+          "minutes": 2,
+          "covers": [
+            "tail-latency",
+            "score-drift"
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "schemaVersion": 1,
+      "id": "baseline-tail-latency",
+      "release": "patch-cnn-baseline",
+      "device": "macos-arm64-cpu",
+      "requirement": "tail-latency",
+      "artifacts": {
+        "model": "41738947f078a111b57007e69d9f6566fd5419290e1f07fd6c8ed440f084c433",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-baseline",
+      "observation": {
+        "unit": "ms",
+        "statistic": "p95",
+        "value": 1.745459,
+        "samples": 300
+      },
+      "source": {
+        "kind": "measured",
+        "identifier": "Local CPU run 20261202T095248500Z / samples.csv"
+      },
+      "integrity": "8bf53c593fb7f825b14c667bdb8f6bdefa1e9b5cc437fe68be7dbcdca92916ee"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "baseline-score-drift",
+      "release": "patch-cnn-baseline",
+      "device": "macos-arm64-cpu",
+      "requirement": "score-drift",
+      "artifacts": {
+        "model": "41738947f078a111b57007e69d9f6566fd5419290e1f07fd6c8ed440f084c433",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-baseline",
+      "observation": {
+        "unit": "ratio",
+        "statistic": "max",
+        "value": 0,
+        "samples": 300
+      },
+      "source": {
+        "kind": "measured",
+        "identifier": "Local CPU run 20261202T095248500Z / samples.csv"
+      },
+      "integrity": "5f4cfdfb2b29f0d3016556c658f63ad9bf9b0cec9d2230519ef5d4d8e349e97c"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "regression-tail-latency",
+      "release": "patch-cnn-regression",
+      "device": "macos-arm64-cpu",
+      "requirement": "tail-latency",
+      "artifacts": {
+        "model": "7798dfea36557b15d466614b661b680c48a93091877ad41f8f7aa5a42f18cca6",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-regression",
+      "observation": {
+        "unit": "ms",
+        "statistic": "p95",
+        "value": 20.749666,
+        "samples": 300
+      },
+      "source": {
+        "kind": "measured",
+        "identifier": "Local CPU run 20261202T095248500Z / samples.csv"
+      },
+      "integrity": "f21cf957f443637faab47550114bb3bdd6eec2624381c5ab04abd6e64b5d43cf"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "regression-score-drift",
+      "release": "patch-cnn-regression",
+      "device": "macos-arm64-cpu",
+      "requirement": "score-drift",
+      "artifacts": {
+        "model": "7798dfea36557b15d466614b661b680c48a93091877ad41f8f7aa5a42f18cca6",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-regression",
+      "observation": {
+        "unit": "ratio",
+        "statistic": "max",
+        "value": 1.1920928955078125e-7,
+        "samples": 300
+      },
+      "source": {
+        "kind": "measured",
+        "identifier": "Local CPU run 20261202T095248500Z / samples.csv"
+      },
+      "integrity": "6b81d640d3df0b996f558d221c9e5b65dad30225629221da65b48ad022cc1e98"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "corrected-tail-latency",
+      "release": "patch-cnn-corrected",
+      "device": "macos-arm64-cpu",
+      "requirement": "tail-latency",
+      "artifacts": {
+        "model": "cf290e6aedb919bf222fecf04530acda07e1d9bedd52400399674546dd161c4e",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-corrected",
+      "observation": {
+        "unit": "ms",
+        "statistic": "p95",
+        "value": 1.753583,
+        "samples": 300
+      },
+      "source": {
+        "kind": "measured",
+        "identifier": "Local CPU run 20261202T095248500Z / samples.csv"
+      },
+      "integrity": "272a5a9caa20bf5bf18aec62cf258bbcc657e20b08fba04e81c115db3f22ac80"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "corrected-score-drift",
+      "release": "patch-cnn-corrected",
+      "device": "macos-arm64-cpu",
+      "requirement": "score-drift",
+      "artifacts": {
+        "model": "cf290e6aedb919bf222fecf04530acda07e1d9bedd52400399674546dd161c4e",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-corrected",
+      "observation": {
+        "unit": "ratio",
+        "statistic": "max",
+        "value": 0,
+        "samples": 300
+      },
+      "source": {
+        "kind": "measured",
+        "identifier": "Local CPU run 20261202T095248500Z / samples.csv"
+      },
+      "integrity": "30d1c0065e1b9003bd6b50ca4d1b9e695c550fbebde525b6940d3af2fb3ccd25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "legacy-candidate-tail-latency",
+      "release": "patch-cnn-regression",
+      "device": "macos-arm64-cpu",
+      "requirement": "tail-latency",
+      "artifacts": {
+        "model": "41738947f078a111b57007e69d9f6566fd5419290e1f07fd6c8ed440f084c433",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-baseline",
+      "observation": {
+        "unit": "ms",
+        "statistic": "p95",
+        "value": 1.745459,
+        "samples": 300
+      },
+      "source": {
+        "kind": "imported",
+        "identifier": "Controlled carry-forward of the measured baseline report"
+      },
+      "integrity": "cc65835dcc322b90c658fd5aa430eb88fef711aaba8c009da7723e58a5742cb0"
+    }
+  ]
+}

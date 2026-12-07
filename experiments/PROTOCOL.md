@@ -1,0 +1,11 @@
+# Evaluation protocol
+
+## Frozen experiment design
+
+Draw 1,200 development cases from seeds 1–1200 and 144 hold-out cases from seeds 20,001–20,144. Keep inputs generated and deterministic. Ground truth follows injection class and assertions derive independently of the production and reference evaluators. Vary the baseline records and explicitly inject missing rows, artifact mismatches, stale timestamps, versions, malformed measurement semantics, minimum sample violations, integrity errors, contradictory runs, duplicates, permission denial and threshold violation. Report agreement, unsafe clearances, false nonready and expected unknowns.
+
+Run paired local timings for 100, 1,000, 10,000 and 100,000 rows. Test sparse multi-release storage, dense single-release storage with one selected policy, plus broad targets. Compare a one-pass tuned full scan, a conventional release index, a static requirement index, a cost-based plan with frozen estimates and a cost-based plan with refreshed counts. All paired runs include identical independent verification. Separately report standalone reference evaluator, index build cost and heap delta. Run five warm-ups and 25 measured repetitions per case, interleaved with deterministic rotation of method order. The synthetic 100k case uses an elevated local harness row budget. Forge limits remain in force. The row-cost constants use local stage microbenchmarks in milliseconds. Capture model inputs and plan trace with the raw timings.
+
+Evaluate retest planning on seeded overlapping coverage sets. Compare full matrix, random, highest raw risk, lowest cost and cost-aware marginal coverage with the exact weighted optimum. Require the same mandatory set and budget. Report whether each comparator meets both before comparing cost or coverage. Use percentile order statistics of recorded timings. No remote API-call reduction or device performance is inferred from the synthetic experiment.
+
+Calibrate on a separate 60,000-row equality workload plus isolated index lookups and integrity checks with `node --import tsx experiments/calibrate.ts`. UI runs use exact index cardinality and can replan when an earlier same-scope plan is present in the user's audit. The benchmark forces deliberately stale bucket counts to quantify the fallback relative to a frozen plan.

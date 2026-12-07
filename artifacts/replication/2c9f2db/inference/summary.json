@@ -1,0 +1,111 @@
+{
+  "os": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "release": "25.6.0",
+    "macOS": "26.7",
+    "macOSBuild": "25G229"
+  },
+  "hardware": {
+    "cpu": null,
+    "hardwareModel": null,
+    "memoryBytes": null
+  },
+  "runtime": {
+    "library": "onnxruntime",
+    "version": "1.32.0",
+    "provider": "CPUExecutionProvider",
+    "graphOptimization": "disabled",
+    "executionMode": "sequential",
+    "intraOpThreads": 1,
+    "interOpThreads": 1,
+    "binaries": {
+      "libonnxruntime.1.32.0.dylib": "fa585fabbea65b823b9a8f7e27d46aee3989d1be7e36b528203d3a1fd613aae7",
+      "onnxruntime_pybind11_state.so": "bfcdebdf235a231dc4b638c2e6c6b8e21c4b3f2faaf14800f1f88c4cc1ffbad9"
+    }
+  },
+  "runtimeFingerprint": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+  "platformFingerprint": "bdb689898bd9b4c040decb76a4d0f6b5c90bbb40ee8c3045cab3aa5906ce5102",
+  "platformFingerprintMeaning": "Host OS and hardware metadata proxy; device firmware was not directly measured.",
+  "data": "Procedurally generated grayscale frames; original untrained CNN; output equivalence only.",
+  "datasetSha256": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+  "runId": "20261202T064504303Z",
+  "observedAt": "2026-12-02T06:45:04.303Z",
+  "weightsSeed": 43127,
+  "datasetSeed": 76499,
+  "warmupCalls": 25,
+  "samplesPerRepetition": 100,
+  "repetitions": 3,
+  "shape": [
+    32,
+    1,
+    1,
+    96,
+    96
+  ],
+  "summary": {
+    "baseline": {
+      "p50_ms": 1.760875,
+      "p95_ms": 1.854541,
+      "p99_ms": 2.433875,
+      "samples": 300,
+      "p95_by_repetition_ms": [
+        1.805625,
+        2.378084,
+        1.8035
+      ],
+      "latency_budget_pass": true,
+      "max_score_drift": 0.0,
+      "model_bytes": 29226,
+      "model_sha256": "41738947f078a111b57007e69d9f6566fd5419290e1f07fd6c8ed440f084c433",
+      "equivalence_pass": true
+    },
+    "regression": {
+      "p50_ms": 21.090084,
+      "p95_ms": 21.774,
+      "p99_ms": 22.253375,
+      "samples": 300,
+      "p95_by_repetition_ms": [
+        21.774,
+        21.913959,
+        21.612583
+      ],
+      "latency_budget_pass": false,
+      "max_score_drift": 1.1920928955078125e-07,
+      "model_bytes": 34065,
+      "model_sha256": "7798dfea36557b15d466614b661b680c48a93091877ad41f8f7aa5a42f18cca6",
+      "equivalence_pass": true
+    },
+    "corrected": {
+      "p50_ms": 1.761208,
+      "p95_ms": 1.812458,
+      "p99_ms": 1.870667,
+      "samples": 300,
+      "p95_by_repetition_ms": [
+        1.791834,
+        1.825667,
+        1.82425
+      ],
+      "latency_budget_pass": true,
+      "max_score_drift": 0.0,
+      "model_bytes": 29227,
+      "model_sha256": "cf290e6aedb919bf222fecf04530acda07e1d9bedd52400399674546dd161c4e",
+      "equivalence_pass": true
+    }
+  },
+  "source": {
+    "gitCommit": "2c9f2dbcab62da9a2d8dc2ef28f573589ba860a2",
+    "runnerContentSha256": "ef0a5ed50276d94ed34a553b14109de0656f27cd0546e92b3d871c9ede76f059",
+    "commitContainsRunner": true,
+    "selectedFingerprint": "2c9f2dbcab62da9a2d8dc2ef28f573589ba860a2",
+    "selectedFingerprintKind": "git-commit"
+  },
+  "python": "3.11.15",
+  "onnx": "1.23.2",
+  "numpy": "2.4.6",
+  "expected": {
+    "baseline": "pass",
+    "regression": "fail",
+    "corrected": "pass"
+  }
+}

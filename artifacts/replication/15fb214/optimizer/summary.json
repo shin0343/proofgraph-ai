@@ -1,0 +1,5606 @@
+{
+  "environment": {
+    "commit": "15fb214e76e867640a43f1e50e45a60e69ba227a",
+    "at": "2026-12-02T06:34:58.684Z",
+    "node": "v22.15.1",
+    "platform": "darwin",
+    "architecture": "arm64",
+    "cpu": "Apple M5 Pro",
+    "cores": 15,
+    "kernel": "25.6.0"
+  },
+  "indexBuilds": [
+    {
+      "size": 100,
+      "distribution": "sparse",
+      "ms": 0.025042000000212283,
+      "heapDeltaBytes": 43192,
+      "dataset": "d395512ac8087d6f8ec8addde59b3340642b37b60b068903d6723756fb5e7a17"
+    },
+    {
+      "size": 100,
+      "distribution": "dense-slice",
+      "ms": 0.018334000000322703,
+      "heapDeltaBytes": 21776,
+      "dataset": "892d9d369588471fc2d88ea57a1441d8b4d5c05d6e8ede7003db289d814f4087"
+    },
+    {
+      "size": 100,
+      "distribution": "sparse-wide",
+      "ms": 0.023874999999861757,
+      "heapDeltaBytes": 39192,
+      "dataset": "d395512ac8087d6f8ec8addde59b3340642b37b60b068903d6723756fb5e7a17"
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse",
+      "ms": 0.14562500000010914,
+      "heapDeltaBytes": 186168,
+      "dataset": "b55519804c54e4a561a885bd25d7f5de1c41af16fec7a54f1b54eb5323c7134f"
+    },
+    {
+      "size": 1000,
+      "distribution": "dense-slice",
+      "ms": 0.12329099999988102,
+      "heapDeltaBytes": 200064,
+      "dataset": "70b2e4694bfc9155d07d4e8ed7b075c8c610c78a2c563d8dffcd5f764538fe6a"
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse-wide",
+      "ms": 0.14991700000064156,
+      "heapDeltaBytes": 186384,
+      "dataset": "b55519804c54e4a561a885bd25d7f5de1c41af16fec7a54f1b54eb5323c7134f"
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse",
+      "ms": 1.4486249999990832,
+      "heapDeltaBytes": 1752904,
+      "dataset": "17619cb4ce7cb16c4904c433bb5fc578f847a37749506fe62cd0f6fcf62cec19"
+    },
+    {
+      "size": 10000,
+      "distribution": "dense-slice",
+      "ms": 1.1837910000012926,
+      "heapDeltaBytes": 1920816,
+      "dataset": "ecb812dde7afa38739a204f2cc61842de44966808915efdbfb9e5e29536381ee"
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse-wide",
+      "ms": 1.882166999999754,
+      "heapDeltaBytes": -10083992,
+      "dataset": "17619cb4ce7cb16c4904c433bb5fc578f847a37749506fe62cd0f6fcf62cec19"
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse",
+      "ms": 16.952500000001237,
+      "heapDeltaBytes": 10523448,
+      "dataset": "55260ab06b8afe98267dabd1bb0abb7782362b683fcf985d6222c2ce3270cd10"
+    },
+    {
+      "size": 100000,
+      "distribution": "dense-slice",
+      "ms": 13.39483399999881,
+      "heapDeltaBytes": 6713216,
+      "dataset": "9a1f55fe0da4c7b6fe59d055fce9b034e8c367e124c3d0ee8ffd5d9b1f1ea2e6"
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse-wide",
+      "ms": 18.469500000001062,
+      "heapDeltaBytes": 1961968,
+      "dataset": "55260ab06b8afe98267dabd1bb0abb7782362b683fcf985d6222c2ce3270cd10"
+    }
+  ],
+  "correctness": {
+    "development": 1200,
+    "holdout": 144,
+    "agreement": 1344,
+    "unsafeReady": 0,
+    "falseNonready": 0,
+    "dataset": "3fa0e3fb665e924a0304190c91b9d68c179349c9ec6f8cbedf8d080fa34ec917"
+  },
+  "summary": [
+    {
+      "size": 100,
+      "distribution": "sparse",
+      "method": "single-pass scan",
+      "p50Ms": 0.2218749999992724,
+      "p95Ms": 0.2552089999999225,
+      "p99Ms": 0.2581669999999576,
+      "medianRows": 100,
+      "oracleRows": 100,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse",
+      "method": "release index",
+      "p50Ms": 0.22225000000071304,
+      "p95Ms": 0.2491250000002765,
+      "p99Ms": 0.25275000000056025,
+      "medianRows": 12,
+      "oracleRows": 100,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse",
+      "method": "static requirement index",
+      "p50Ms": 0.21979099999953178,
+      "p95Ms": 0.23554199999944103,
+      "p99Ms": 0.24141699999927368,
+      "medianRows": 2,
+      "oracleRows": 100,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse",
+      "method": "frozen optimizer",
+      "p50Ms": 0.2212920000001759,
+      "p95Ms": 0.23204100000020844,
+      "p99Ms": 0.2764999999999418,
+      "medianRows": 100,
+      "oracleRows": 100,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse",
+      "method": "adaptive optimizer",
+      "p50Ms": 0.218166999999994,
+      "p95Ms": 0.2358329999997295,
+      "p99Ms": 0.2645839999995587,
+      "medianRows": 2,
+      "oracleRows": 100,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse",
+      "method": "standalone oracle",
+      "p50Ms": 0.1108749999993961,
+      "p95Ms": 0.13341600000057952,
+      "p99Ms": 0.27329199999985576,
+      "medianRows": 0,
+      "oracleRows": 100,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "dense-slice",
+      "method": "single-pass scan",
+      "p50Ms": 0.2338339999996606,
+      "p95Ms": 0.24145800000042072,
+      "p99Ms": 0.24400000000059663,
+      "medianRows": 100,
+      "oracleRows": 100,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "dense-slice",
+      "method": "release index",
+      "p50Ms": 0.23395799999980227,
+      "p95Ms": 0.24545800000032614,
+      "p99Ms": 0.2662909999999101,
+      "medianRows": 91,
+      "oracleRows": 100,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "dense-slice",
+      "method": "static requirement index",
+      "p50Ms": 0.2327500000001237,
+      "p95Ms": 0.23833300000023883,
+      "p99Ms": 0.25900000000001455,
+      "medianRows": 2,
+      "oracleRows": 100,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "dense-slice",
+      "method": "frozen optimizer",
+      "p50Ms": 0.2257500000005166,
+      "p95Ms": 0.23804200000085984,
+      "p99Ms": 0.23829200000000128,
+      "medianRows": 100,
+      "oracleRows": 100,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "dense-slice",
+      "method": "adaptive optimizer",
+      "p50Ms": 0.23283300000002782,
+      "p95Ms": 0.24549999999999272,
+      "p99Ms": 0.3828750000002401,
+      "medianRows": 2,
+      "oracleRows": 100,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "dense-slice",
+      "method": "standalone oracle",
+      "p50Ms": 0.11070800000015879,
+      "p95Ms": 0.12041700000008859,
+      "p99Ms": 0.140625,
+      "medianRows": 0,
+      "oracleRows": 100,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse-wide",
+      "method": "single-pass scan",
+      "p50Ms": 1.397541999999703,
+      "p95Ms": 1.459791999999652,
+      "p99Ms": 1.4724169999999503,
+      "medianRows": 100,
+      "oracleRows": 900,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse-wide",
+      "method": "release index",
+      "p50Ms": 1.3997499999995853,
+      "p95Ms": 1.5485829999997804,
+      "p99Ms": 1.6062080000001515,
+      "medianRows": 12,
+      "oracleRows": 900,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse-wide",
+      "method": "static requirement index",
+      "p50Ms": 1.372957999999926,
+      "p95Ms": 1.4842920000000959,
+      "p99Ms": 1.5394590000005337,
+      "medianRows": 12,
+      "oracleRows": 900,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse-wide",
+      "method": "frozen optimizer",
+      "p50Ms": 1.3770000000004075,
+      "p95Ms": 1.4354999999995925,
+      "p99Ms": 1.4505419999995866,
+      "medianRows": 100,
+      "oracleRows": 900,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse-wide",
+      "method": "adaptive optimizer",
+      "p50Ms": 1.3876660000005359,
+      "p95Ms": 1.4928749999999127,
+      "p99Ms": 1.5261669999999867,
+      "medianRows": 12,
+      "oracleRows": 900,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 100,
+      "distribution": "sparse-wide",
+      "method": "standalone oracle",
+      "p50Ms": 0.6751659999999902,
+      "p95Ms": 0.7264169999998558,
+      "p99Ms": 0.726875000000291,
+      "medianRows": 0,
+      "oracleRows": 900,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse",
+      "method": "single-pass scan",
+      "p50Ms": 0.23504200000024866,
+      "p95Ms": 0.25583300000016607,
+      "p99Ms": 0.26062499999989086,
+      "medianRows": 1000,
+      "oracleRows": 1000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse",
+      "method": "release index",
+      "p50Ms": 0.23262500000055297,
+      "p95Ms": 0.24641700000029232,
+      "p99Ms": 0.4214160000001357,
+      "medianRows": 12,
+      "oracleRows": 1000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse",
+      "method": "static requirement index",
+      "p50Ms": 0.2335000000002765,
+      "p95Ms": 0.24866600000041217,
+      "p99Ms": 0.26483399999960966,
+      "medianRows": 2,
+      "oracleRows": 1000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse",
+      "method": "frozen optimizer",
+      "p50Ms": 0.2327500000001237,
+      "p95Ms": 0.2507919999998194,
+      "p99Ms": 0.26154200000019046,
+      "medianRows": 1000,
+      "oracleRows": 1000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse",
+      "method": "adaptive optimizer",
+      "p50Ms": 0.23083299999962037,
+      "p95Ms": 0.2949170000001686,
+      "p99Ms": 0.415207999998529,
+      "medianRows": 2,
+      "oracleRows": 1000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse",
+      "method": "standalone oracle",
+      "p50Ms": 0.11458299999958399,
+      "p95Ms": 0.12291699999968841,
+      "p99Ms": 0.1236670000007507,
+      "medianRows": 0,
+      "oracleRows": 1000,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "dense-slice",
+      "method": "single-pass scan",
+      "p50Ms": 0.22808299999996962,
+      "p95Ms": 0.24020800000107556,
+      "p99Ms": 0.24504200000046694,
+      "medianRows": 1000,
+      "oracleRows": 1000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "dense-slice",
+      "method": "release index",
+      "p50Ms": 0.2275420000005397,
+      "p95Ms": 0.24041599999873142,
+      "p99Ms": 0.24512500000128057,
+      "medianRows": 991,
+      "oracleRows": 1000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "dense-slice",
+      "method": "static requirement index",
+      "p50Ms": 0.22629199999937555,
+      "p95Ms": 0.24037499999940337,
+      "p99Ms": 0.2520830000012211,
+      "medianRows": 2,
+      "oracleRows": 1000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "dense-slice",
+      "method": "frozen optimizer",
+      "p50Ms": 0.23058300000047893,
+      "p95Ms": 0.24420800000007148,
+      "p99Ms": 0.2449159999996482,
+      "medianRows": 1000,
+      "oracleRows": 1000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "dense-slice",
+      "method": "adaptive optimizer",
+      "p50Ms": 0.22700000000077125,
+      "p95Ms": 0.26691700000083074,
+      "p99Ms": 0.38191699999879347,
+      "medianRows": 2,
+      "oracleRows": 1000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "dense-slice",
+      "method": "standalone oracle",
+      "p50Ms": 0.1132500000003347,
+      "p95Ms": 0.11974999999983993,
+      "p99Ms": 0.12116600000081235,
+      "medianRows": 0,
+      "oracleRows": 1000,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse-wide",
+      "method": "single-pass scan",
+      "p50Ms": 1.391791000000012,
+      "p95Ms": 1.4335420000006707,
+      "p99Ms": 1.443583000000217,
+      "medianRows": 1000,
+      "oracleRows": 9000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse-wide",
+      "method": "release index",
+      "p50Ms": 1.3821250000000873,
+      "p95Ms": 1.4358749999992142,
+      "p99Ms": 1.4437499999985448,
+      "medianRows": 12,
+      "oracleRows": 9000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse-wide",
+      "method": "static requirement index",
+      "p50Ms": 1.367833000000246,
+      "p95Ms": 1.4362919999985024,
+      "p99Ms": 1.5877089999994496,
+      "medianRows": 12,
+      "oracleRows": 9000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse-wide",
+      "method": "frozen optimizer",
+      "p50Ms": 1.3871669999989535,
+      "p95Ms": 1.4662499999994907,
+      "p99Ms": 2.67120900000009,
+      "medianRows": 1000,
+      "oracleRows": 9000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse-wide",
+      "method": "adaptive optimizer",
+      "p50Ms": 1.3957080000000133,
+      "p95Ms": 1.4425840000003518,
+      "p99Ms": 2.5071250000000873,
+      "medianRows": 12,
+      "oracleRows": 9000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 1000,
+      "distribution": "sparse-wide",
+      "method": "standalone oracle",
+      "p50Ms": 0.6975000000002183,
+      "p95Ms": 0.7302500000005239,
+      "p99Ms": 0.7797499999996944,
+      "medianRows": 0,
+      "oracleRows": 9000,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse",
+      "method": "single-pass scan",
+      "p50Ms": 0.2751250000001164,
+      "p95Ms": 0.2864579999986745,
+      "p99Ms": 0.2957079999996495,
+      "medianRows": 10000,
+      "oracleRows": 10000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse",
+      "method": "release index",
+      "p50Ms": 0.24437500000021828,
+      "p95Ms": 0.25279199999931734,
+      "p99Ms": 0.2529579999991256,
+      "medianRows": 12,
+      "oracleRows": 10000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse",
+      "method": "static requirement index",
+      "p50Ms": 0.24337500000001455,
+      "p95Ms": 0.2557919999999285,
+      "p99Ms": 0.7652079999988928,
+      "medianRows": 2,
+      "oracleRows": 10000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse",
+      "method": "frozen optimizer",
+      "p50Ms": 0.27466700000150013,
+      "p95Ms": 0.28370800000084273,
+      "p99Ms": 0.2891249999993306,
+      "medianRows": 10000,
+      "oracleRows": 10000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse",
+      "method": "adaptive optimizer",
+      "p50Ms": 0.24487500000032014,
+      "p95Ms": 0.2527090000003227,
+      "p99Ms": 0.26512499999989814,
+      "medianRows": 2,
+      "oracleRows": 10000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse",
+      "method": "standalone oracle",
+      "p50Ms": 0.13004199999886623,
+      "p95Ms": 0.1354170000013255,
+      "p99Ms": 0.1354590000009921,
+      "medianRows": 0,
+      "oracleRows": 10000,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "dense-slice",
+      "method": "single-pass scan",
+      "p50Ms": 0.2964160000010452,
+      "p95Ms": 0.3247909999990952,
+      "p99Ms": 0.3314169999994192,
+      "medianRows": 10000,
+      "oracleRows": 10000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "dense-slice",
+      "method": "release index",
+      "p50Ms": 0.2984579999993002,
+      "p95Ms": 0.3130830000009155,
+      "p99Ms": 0.3211250000003929,
+      "medianRows": 9991,
+      "oracleRows": 10000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "dense-slice",
+      "method": "static requirement index",
+      "p50Ms": 0.25358300000152667,
+      "p95Ms": 0.2662500000005821,
+      "p99Ms": 0.27179199999955017,
+      "medianRows": 2,
+      "oracleRows": 10000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "dense-slice",
+      "method": "frozen optimizer",
+      "p50Ms": 0.301499999999578,
+      "p95Ms": 0.3152090000003227,
+      "p99Ms": 0.3333330000004935,
+      "medianRows": 10000,
+      "oracleRows": 10000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "dense-slice",
+      "method": "adaptive optimizer",
+      "p50Ms": 0.253458999999566,
+      "p95Ms": 0.25945800000044983,
+      "p99Ms": 0.26658299999871815,
+      "medianRows": 2,
+      "oracleRows": 10000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "dense-slice",
+      "method": "standalone oracle",
+      "p50Ms": 0.1367499999996653,
+      "p95Ms": 0.14162500000020373,
+      "p99Ms": 0.14458299999932933,
+      "medianRows": 0,
+      "oracleRows": 10000,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse-wide",
+      "method": "single-pass scan",
+      "p50Ms": 1.560124999999971,
+      "p95Ms": 1.5971249999984138,
+      "p99Ms": 1.6104159999995318,
+      "medianRows": 10000,
+      "oracleRows": 90000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse-wide",
+      "method": "release index",
+      "p50Ms": 1.5279169999994338,
+      "p95Ms": 1.5666249999994761,
+      "p99Ms": 1.6709169999994629,
+      "medianRows": 12,
+      "oracleRows": 90000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse-wide",
+      "method": "static requirement index",
+      "p50Ms": 1.533499999999549,
+      "p95Ms": 1.6054160000003321,
+      "p99Ms": 1.7054579999985435,
+      "medianRows": 12,
+      "oracleRows": 90000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse-wide",
+      "method": "frozen optimizer",
+      "p50Ms": 1.53216699999939,
+      "p95Ms": 1.6088749999998981,
+      "p99Ms": 1.642667000000074,
+      "medianRows": 10000,
+      "oracleRows": 90000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse-wide",
+      "method": "adaptive optimizer",
+      "p50Ms": 1.5080419999994774,
+      "p95Ms": 1.6153340000000753,
+      "p99Ms": 1.6543340000007447,
+      "medianRows": 12,
+      "oracleRows": 90000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 10000,
+      "distribution": "sparse-wide",
+      "method": "standalone oracle",
+      "p50Ms": 0.8340000000007421,
+      "p95Ms": 0.8630420000008598,
+      "p99Ms": 0.8770000000004075,
+      "medianRows": 0,
+      "oracleRows": 90000,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse",
+      "method": "single-pass scan",
+      "p50Ms": 0.7009159999997792,
+      "p95Ms": 0.7307500000006257,
+      "p99Ms": 0.7307920000002923,
+      "medianRows": 100000,
+      "oracleRows": 100000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse",
+      "method": "release index",
+      "p50Ms": 0.42354100000011385,
+      "p95Ms": 0.4436249999998836,
+      "p99Ms": 0.4659160000010161,
+      "medianRows": 12,
+      "oracleRows": 100000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse",
+      "method": "static requirement index",
+      "p50Ms": 0.4242919999996957,
+      "p95Ms": 0.44162499999947613,
+      "p99Ms": 0.4431249999997817,
+      "medianRows": 2,
+      "oracleRows": 100000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse",
+      "method": "frozen optimizer",
+      "p50Ms": 0.7022499999984575,
+      "p95Ms": 0.7462910000012926,
+      "p99Ms": 0.7507910000003903,
+      "medianRows": 100000,
+      "oracleRows": 100000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse",
+      "method": "adaptive optimizer",
+      "p50Ms": 0.4239579999994021,
+      "p95Ms": 0.4482499999994616,
+      "p99Ms": 0.47450000000026193,
+      "medianRows": 2,
+      "oracleRows": 100000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse",
+      "method": "standalone oracle",
+      "p50Ms": 0.312208000001192,
+      "p95Ms": 0.3239580000008573,
+      "p99Ms": 0.34516700000131095,
+      "medianRows": 0,
+      "oracleRows": 100000,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "dense-slice",
+      "method": "single-pass scan",
+      "p50Ms": 0.9909160000006523,
+      "p95Ms": 1.1171249999988504,
+      "p99Ms": 1.146708000000217,
+      "medianRows": 100000,
+      "oracleRows": 100000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "dense-slice",
+      "method": "release index",
+      "p50Ms": 0.9880830000001879,
+      "p95Ms": 1.09900000000016,
+      "p99Ms": 1.1710839999996097,
+      "medianRows": 99991,
+      "oracleRows": 100000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "dense-slice",
+      "method": "static requirement index",
+      "p50Ms": 0.5157920000001468,
+      "p95Ms": 0.6239999999997963,
+      "p99Ms": 0.6297919999997248,
+      "medianRows": 2,
+      "oracleRows": 100000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "dense-slice",
+      "method": "frozen optimizer",
+      "p50Ms": 0.9755409999997937,
+      "p95Ms": 1.1677500000005239,
+      "p99Ms": 1.1770419999993464,
+      "medianRows": 100000,
+      "oracleRows": 100000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "dense-slice",
+      "method": "adaptive optimizer",
+      "p50Ms": 0.5161250000001019,
+      "p95Ms": 0.6305840000004537,
+      "p99Ms": 0.6456249999991996,
+      "medianRows": 2,
+      "oracleRows": 100000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "dense-slice",
+      "method": "standalone oracle",
+      "p50Ms": 0.39495800000076997,
+      "p95Ms": 0.4720840000009048,
+      "p99Ms": 0.48804200000085984,
+      "medianRows": 0,
+      "oracleRows": 100000,
+      "plans": [
+        "reference"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse-wide",
+      "method": "single-pass scan",
+      "p50Ms": 3.6856669999997393,
+      "p95Ms": 4.215417000001253,
+      "p99Ms": 4.877709000000323,
+      "medianRows": 100000,
+      "oracleRows": 900000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse-wide",
+      "method": "release index",
+      "p50Ms": 3.4192500000008295,
+      "p95Ms": 3.7669589999986783,
+      "p99Ms": 4.188791999999012,
+      "medianRows": 12,
+      "oracleRows": 900000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse-wide",
+      "method": "static requirement index",
+      "p50Ms": 3.399541999999201,
+      "p95Ms": 4.205458999998882,
+      "p99Ms": 4.73450000000048,
+      "medianRows": 12,
+      "oracleRows": 900000,
+      "plans": [
+        "requirement-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse-wide",
+      "method": "frozen optimizer",
+      "p50Ms": 3.7156249999989086,
+      "p95Ms": 3.8872080000001006,
+      "p99Ms": 5.164708000000246,
+      "medianRows": 100000,
+      "oracleRows": 900000,
+      "plans": [
+        "full-scan"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse-wide",
+      "method": "adaptive optimizer",
+      "p50Ms": 3.4234579999993002,
+      "p95Ms": 3.9882920000000013,
+      "p99Ms": 4.501333000000159,
+      "medianRows": 12,
+      "oracleRows": 900000,
+      "plans": [
+        "release-index"
+      ]
+    },
+    {
+      "size": 100000,
+      "distribution": "sparse-wide",
+      "method": "standalone oracle",
+      "p50Ms": 2.652749999999287,
+      "p95Ms": 3.2178750000002765,
+      "p99Ms": 3.2362909999992553,
+      "medianRows": 0,
+      "oracleRows": 900000,
+      "plans": [
+        "reference"
+      ]
+    }
+  ],
+  "retests": [
+    {
+      "seed": 40001,
+      "budget": 30,
+      "minimumMandatoryMinutes": 13,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 81,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 17,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 17,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40002,
+      "budget": 31,
+      "minimumMandatoryMinutes": 25,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 84,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 27,
+          "weight": 41,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 25,
+          "weight": 54,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 26,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40003,
+      "budget": 33,
+      "minimumMandatoryMinutes": 26,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 101,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 46,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 30,
+          "weight": 46,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 32,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 26,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 26,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40004,
+      "budget": 34,
+      "minimumMandatoryMinutes": 43,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 120,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 32,
+          "weight": 17,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 34,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 28,
+          "weight": 35,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40005,
+      "budget": 35,
+      "minimumMandatoryMinutes": 33,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 110,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 35,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40006,
+      "budget": 36,
+      "minimumMandatoryMinutes": 25,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 100,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 36,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 32,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40007,
+      "budget": 37,
+      "minimumMandatoryMinutes": 36,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 102,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 36,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 36,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 36,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40008,
+      "budget": 38,
+      "minimumMandatoryMinutes": 22,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 93,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 34,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 37,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 37,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 27,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 24,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40009,
+      "budget": 25,
+      "minimumMandatoryMinutes": 31,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 99,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 22,
+          "weight": 29,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 20,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 21,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40010,
+      "budget": 26,
+      "minimumMandatoryMinutes": 32,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 89,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 26,
+          "weight": 36,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 26,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40011,
+      "budget": 27,
+      "minimumMandatoryMinutes": 31,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 92,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 21,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 26,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40012,
+      "budget": 28,
+      "minimumMandatoryMinutes": 36,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 109,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 30,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 21,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40013,
+      "budget": 29,
+      "minimumMandatoryMinutes": 36,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 85,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 26,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 23,
+          "weight": 35,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40014,
+      "budget": 31,
+      "minimumMandatoryMinutes": 32,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 103,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 44,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 30,
+          "weight": 44,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 44,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40015,
+      "budget": 32,
+      "minimumMandatoryMinutes": 28,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 93,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 31,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 30,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 28,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 28,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40016,
+      "budget": 33,
+      "minimumMandatoryMinutes": 29,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 97,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 29,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40017,
+      "budget": 34,
+      "minimumMandatoryMinutes": 29,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 100,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 34,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 54,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 31,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40018,
+      "budget": 35,
+      "minimumMandatoryMinutes": 24,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 103,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 33,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 34,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 28,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 24,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 24,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40019,
+      "budget": 36,
+      "minimumMandatoryMinutes": 29,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 93,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 35,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 27,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 35,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 35,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40020,
+      "budget": 38,
+      "minimumMandatoryMinutes": 29,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 112,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 33,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 37,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 28,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40021,
+      "budget": 39,
+      "minimumMandatoryMinutes": 28,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 89,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 38,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 37,
+          "weight": 54,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 36,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 36,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 36,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40022,
+      "budget": 25,
+      "minimumMandatoryMinutes": 47,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 91,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 31,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 21,
+          "weight": 35,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 23,
+          "weight": 31,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40023,
+      "budget": 26,
+      "minimumMandatoryMinutes": 29,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 109,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 22,
+          "weight": 46,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 24,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40024,
+      "budget": 27,
+      "minimumMandatoryMinutes": 23,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 99,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 24,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 24,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 23,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 23,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40025,
+      "budget": 29,
+      "minimumMandatoryMinutes": 49,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 118,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 22,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 27,
+          "weight": 27,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40026,
+      "budget": 30,
+      "minimumMandatoryMinutes": 34,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 93,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 27,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40027,
+      "budget": 31,
+      "minimumMandatoryMinutes": 18,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 84,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 27,
+          "weight": 46,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 31,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 28,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 28,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40028,
+      "budget": 32,
+      "minimumMandatoryMinutes": 30,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 87,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 35,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 31,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 25,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 30,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 30,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40029,
+      "budget": 33,
+      "minimumMandatoryMinutes": 31,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 106,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 24,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 31,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 31,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40030,
+      "budget": 35,
+      "minimumMandatoryMinutes": 33,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 24,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 31,
+          "weight": 40,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40031,
+      "budget": 36,
+      "minimumMandatoryMinutes": 26,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 86,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 36,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 34,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 34,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 31,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 27,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40032,
+      "budget": 37,
+      "minimumMandatoryMinutes": 19,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 90,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 36,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 34,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 33,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 34,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 34,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40033,
+      "budget": 38,
+      "minimumMandatoryMinutes": 32,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 107,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 33,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 33,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 32,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 32,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40034,
+      "budget": 39,
+      "minimumMandatoryMinutes": 23,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 110,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 36,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 36,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40035,
+      "budget": 25,
+      "minimumMandatoryMinutes": 24,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 100,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 16,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 16,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 16,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 24,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 24,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40036,
+      "budget": 27,
+      "minimumMandatoryMinutes": 32,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 91,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 21,
+          "weight": 28,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 21,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 22,
+          "weight": 31,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40037,
+      "budget": 28,
+      "minimumMandatoryMinutes": 29,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 23,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 25,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 25,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40038,
+      "budget": 29,
+      "minimumMandatoryMinutes": 22,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 84,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 29,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 27,
+          "weight": 46,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 28,
+          "weight": 35,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 26,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 26,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40039,
+      "budget": 30,
+      "minimumMandatoryMinutes": 33,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 103,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 40,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 30,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 30,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40040,
+      "budget": 31,
+      "minimumMandatoryMinutes": 30,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 107,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 24,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 29,
+          "weight": 46,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 29,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 30,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 30,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40041,
+      "budget": 33,
+      "minimumMandatoryMinutes": 29,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 96,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 32,
+          "weight": 27,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 29,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 29,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40042,
+      "budget": 34,
+      "minimumMandatoryMinutes": 22,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 101,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 36,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40043,
+      "budget": 35,
+      "minimumMandatoryMinutes": 33,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 118,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 34,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 27,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 31,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 33,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 33,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40044,
+      "budget": 36,
+      "minimumMandatoryMinutes": 21,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 34,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 36,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 27,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 27,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40045,
+      "budget": 37,
+      "minimumMandatoryMinutes": 15,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 70,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 34,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 35,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 25,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 25,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40046,
+      "budget": 38,
+      "minimumMandatoryMinutes": 33,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 102,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 33,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40047,
+      "budget": 25,
+      "minimumMandatoryMinutes": 35,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 106,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 22,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 21,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 22,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40048,
+      "budget": 26,
+      "minimumMandatoryMinutes": 29,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 26,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 24,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 22,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40049,
+      "budget": 27,
+      "minimumMandatoryMinutes": 33,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 100,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 20,
+          "weight": 21,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 22,
+          "weight": 41,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 23,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40050,
+      "budget": 28,
+      "minimumMandatoryMinutes": 33,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 104,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 26,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 25,
+          "weight": 19,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40051,
+      "budget": 29,
+      "minimumMandatoryMinutes": 17,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 94,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 27,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 17,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 17,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40052,
+      "budget": 31,
+      "minimumMandatoryMinutes": 36,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 98,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 28,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40053,
+      "budget": 32,
+      "minimumMandatoryMinutes": 29,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 101,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 26,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 23,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 32,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40054,
+      "budget": 33,
+      "minimumMandatoryMinutes": 30,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 105,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 29,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 30,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 30,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40055,
+      "budget": 34,
+      "minimumMandatoryMinutes": 14,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 96,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 28,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 24,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 24,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40056,
+      "budget": 35,
+      "minimumMandatoryMinutes": 37,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 100,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 35,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 36,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 34,
+          "weight": 27,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40057,
+      "budget": 37,
+      "minimumMandatoryMinutes": 42,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 117,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 32,
+          "weight": 26,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 31,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 27,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40058,
+      "budget": 38,
+      "minimumMandatoryMinutes": 30,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 78,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 38,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 38,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 36,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 35,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 34,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40059,
+      "budget": 39,
+      "minimumMandatoryMinutes": 26,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 98,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 35,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 38,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 31,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 36,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 27,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40060,
+      "budget": 25,
+      "minimumMandatoryMinutes": 35,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 116,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 23,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 23,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 17,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40061,
+      "budget": 26,
+      "minimumMandatoryMinutes": 42,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 92,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 26,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40062,
+      "budget": 27,
+      "minimumMandatoryMinutes": 31,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 24,
+          "weight": 29,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 27,
+          "weight": 44,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 18,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40063,
+      "budget": 29,
+      "minimumMandatoryMinutes": 29,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 112,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 29,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 29,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 35,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 29,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40064,
+      "budget": 30,
+      "minimumMandatoryMinutes": 25,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 88,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 25,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 25,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 25,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40065,
+      "budget": 31,
+      "minimumMandatoryMinutes": 20,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 78,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 26,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 26,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40066,
+      "budget": 32,
+      "minimumMandatoryMinutes": 12,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 82,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 31,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 32,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 24,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 19,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40067,
+      "budget": 33,
+      "minimumMandatoryMinutes": 49,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 101,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 30,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40068,
+      "budget": 35,
+      "minimumMandatoryMinutes": 33,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 103,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 31,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 35,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 33,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 35,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40069,
+      "budget": 36,
+      "minimumMandatoryMinutes": 31,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 108,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 34,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 28,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 31,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 31,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40070,
+      "budget": 37,
+      "minimumMandatoryMinutes": 54,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 99,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 32,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 33,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40071,
+      "budget": 38,
+      "minimumMandatoryMinutes": 17,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 89,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 36,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 33,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 31,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 27,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40072,
+      "budget": 39,
+      "minimumMandatoryMinutes": 29,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 93,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 36,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 39,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 36,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 29,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40073,
+      "budget": 25,
+      "minimumMandatoryMinutes": 31,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 97,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 24,
+          "weight": 30,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 19,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 30,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40074,
+      "budget": 27,
+      "minimumMandatoryMinutes": 45,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 114,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 26,
+          "weight": 36,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 24,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 18,
+          "weight": 23,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40075,
+      "budget": 28,
+      "minimumMandatoryMinutes": 43,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 91,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 26,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 25,
+          "weight": 44,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 23,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40076,
+      "budget": 29,
+      "minimumMandatoryMinutes": 29,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 122,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 27,
+          "weight": 24,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 26,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 20,
+          "weight": 6,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40077,
+      "budget": 30,
+      "minimumMandatoryMinutes": 29,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 111,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 27,
+          "weight": 14,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 41,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 25,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40078,
+      "budget": 31,
+      "minimumMandatoryMinutes": 18,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 74,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 30,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 23,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 23,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40079,
+      "budget": 33,
+      "minimumMandatoryMinutes": 20,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 78,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 32,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 29,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 28,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 28,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40080,
+      "budget": 34,
+      "minimumMandatoryMinutes": 22,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 27,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 32,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 32,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40081,
+      "budget": 35,
+      "minimumMandatoryMinutes": 12,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 114,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 11,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 26,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 35,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 22,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 22,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40082,
+      "budget": 36,
+      "minimumMandatoryMinutes": 48,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 104,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 32,
+          "weight": 38,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 35,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40083,
+      "budget": 37,
+      "minimumMandatoryMinutes": 50,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 108,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 16,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 37,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40084,
+      "budget": 39,
+      "minimumMandatoryMinutes": 24,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 83,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 35,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 33,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 34,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 35,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40085,
+      "budget": 25,
+      "minimumMandatoryMinutes": 22,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 87,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 24,
+          "weight": 29,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 23,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 18,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 22,
+          "weight": 54,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 23,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40086,
+      "budget": 26,
+      "minimumMandatoryMinutes": 27,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 106,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 24,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 20,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 17,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40087,
+      "budget": 27,
+      "minimumMandatoryMinutes": 19,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 27,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 21,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 27,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 25,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40088,
+      "budget": 28,
+      "minimumMandatoryMinutes": 41,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 99,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 27,
+          "weight": 24,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 27,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 19,
+          "weight": 16,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40089,
+      "budget": 29,
+      "minimumMandatoryMinutes": 21,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 103,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 27,
+          "weight": 35,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 21,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 21,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40090,
+      "budget": 31,
+      "minimumMandatoryMinutes": 32,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 94,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 29,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40091,
+      "budget": 32,
+      "minimumMandatoryMinutes": 30,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 111,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 30,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 30,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 30,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40092,
+      "budget": 33,
+      "minimumMandatoryMinutes": 19,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 87,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 24,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 30,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 28,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40093,
+      "budget": 34,
+      "minimumMandatoryMinutes": 27,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 105,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 27,
+          "weight": 49,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 34,
+          "weight": 54,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 27,
+          "weight": 54,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 34,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40094,
+      "budget": 35,
+      "minimumMandatoryMinutes": 16,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 107,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 27,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 34,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 34,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 21,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 21,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40095,
+      "budget": 37,
+      "minimumMandatoryMinutes": 38,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 97,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 36,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 36,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 33,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40096,
+      "budget": 38,
+      "minimumMandatoryMinutes": 20,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 87,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 32,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 38,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 33,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 26,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40097,
+      "budget": 39,
+      "minimumMandatoryMinutes": 22,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 92,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 38,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 36,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 36,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 31,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 31,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40098,
+      "budget": 25,
+      "minimumMandatoryMinutes": 28,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 82,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 46,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 23,
+          "weight": 40,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40099,
+      "budget": 26,
+      "minimumMandatoryMinutes": 29,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 84,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 24,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 24,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 20,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40100,
+      "budget": 27,
+      "minimumMandatoryMinutes": 19,
+      "gap": 3,
+      "results": {
+        "full": {
+          "minutes": 89,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 25,
+          "weight": 24,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 23,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 26,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 19,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 24,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40101,
+      "budget": 29,
+      "minimumMandatoryMinutes": 41,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 94,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 39,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 29,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 25,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40102,
+      "budget": 30,
+      "minimumMandatoryMinutes": 26,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 112,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 29,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 29,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 24,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 26,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 26,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40103,
+      "budget": 31,
+      "minimumMandatoryMinutes": 40,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 102,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 34,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 30,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 23,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40104,
+      "budget": 32,
+      "minimumMandatoryMinutes": 26,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 91,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 44,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 29,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 30,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 26,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 26,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40105,
+      "budget": 33,
+      "minimumMandatoryMinutes": 24,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 30,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 29,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 29,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40106,
+      "budget": 35,
+      "minimumMandatoryMinutes": 27,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 99,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 35,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 31,
+          "weight": 53,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 27,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 27,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40107,
+      "budget": 36,
+      "minimumMandatoryMinutes": 33,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 102,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 27,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 34,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 35,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 33,
+          "weight": 54,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 33,
+          "weight": 54,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40108,
+      "budget": 37,
+      "minimumMandatoryMinutes": 45,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 106,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 35,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 27,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 32,
+          "weight": 44,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40109,
+      "budget": 38,
+      "minimumMandatoryMinutes": 49,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 82,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 37,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 38,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 37,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40110,
+      "budget": 39,
+      "minimumMandatoryMinutes": 69,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 114,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 36,
+          "weight": 30,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 36,
+          "weight": 33,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40111,
+      "budget": 26,
+      "minimumMandatoryMinutes": 24,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 118,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 22,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 22,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 17,
+          "weight": 32,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 24,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 24,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40112,
+      "budget": 27,
+      "minimumMandatoryMinutes": 34,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 95,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 23,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 23,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 20,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40113,
+      "budget": 28,
+      "minimumMandatoryMinutes": 20,
+      "gap": 6,
+      "results": {
+        "full": {
+          "minutes": 85,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 28,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 23,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 20,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 20,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 23,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40114,
+      "budget": 29,
+      "minimumMandatoryMinutes": 23,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 88,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 29,
+          "weight": 40,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 27,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 23,
+          "weight": 60,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 23,
+          "weight": 60,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40115,
+      "budget": 30,
+      "minimumMandatoryMinutes": 31,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 92,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 28,
+          "weight": 50,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 30,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40116,
+      "budget": 31,
+      "minimumMandatoryMinutes": 31,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 96,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 30,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 31,
+          "weight": 37,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 43,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 31,
+          "weight": 57,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 31,
+          "weight": 57,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40117,
+      "budget": 33,
+      "minimumMandatoryMinutes": 25,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 100,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 29,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 33,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "marginal": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 32,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40118,
+      "budget": 34,
+      "minimumMandatoryMinutes": 35,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 90,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 31,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 32,
+          "weight": 52,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 27,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    },
+    {
+      "seed": 40119,
+      "budget": 35,
+      "minimumMandatoryMinutes": 24,
+      "gap": 0,
+      "results": {
+        "full": {
+          "minutes": 94,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 33,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 55,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 29,
+          "weight": 45,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 33,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "exact": {
+          "minutes": 27,
+          "weight": 63,
+          "mandatoryCovered": true
+        }
+      }
+    },
+    {
+      "seed": 40120,
+      "budget": 36,
+      "minimumMandatoryMinutes": 37,
+      "gap": null,
+      "results": {
+        "full": {
+          "minutes": 113,
+          "weight": 63,
+          "mandatoryCovered": true
+        },
+        "random": {
+          "minutes": 34,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "risk": {
+          "minutes": 35,
+          "weight": 47,
+          "mandatoryCovered": false
+        },
+        "cost": {
+          "minutes": 27,
+          "weight": 42,
+          "mandatoryCovered": false
+        },
+        "marginal": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        },
+        "exact": {
+          "minutes": 0,
+          "weight": 0,
+          "mandatoryCovered": false
+        }
+      }
+    }
+  ]
+}

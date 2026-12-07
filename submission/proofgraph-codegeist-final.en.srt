@@ -1,0 +1,122 @@
+1
+00:00:00,300 --> 00:00:04,867
+56.8 milliseconds. The limit for this device is
+40.
+
+2
+00:00:05,067 --> 00:00:11,167
+And the accuracy report belongs to an older
+model. Would you approve this release?
+
+3
+00:00:11,900 --> 00:00:16,900
+I built ProofGraph AI inside Jira for industrial
+release teams.
+
+4
+00:00:17,100 --> 00:00:22,767
+It checks whether each measurement belongs to
+the exact device, model, firmware, and
+
+5
+00:00:22,767 --> 00:00:24,067
+runtime being released.
+
+6
+00:00:24,800 --> 00:00:30,467
+Each decision shows the policy, the accepted
+measurement, and why other records were
+
+7
+00:00:30,467 --> 00:00:30,900
+rejected.
+
+8
+00:00:31,100 --> 00:00:36,400
+That makes the next retest specific. You know
+what to rerun, and why.
+
+9
+00:00:37,133 --> 00:00:43,633
+On the production site, I changed one thing: the
+Confluence policy went from version one to
+
+10
+00:00:43,633 --> 00:00:44,433
+version two.
+
+11
+00:00:44,633 --> 00:00:50,867
+The release that used Teamwork Graph required a
+retest. The Jira only control stayed ready.
+
+12
+00:00:50,867 --> 00:00:54,200
+Restoring the policy brought back the original
+snapshot.
+
+13
+00:00:54,933 --> 00:01:00,433
+The planner compares a full scan with release
+and requirement indexes. On this small
+
+14
+00:01:00,433 --> 00:01:02,400
+fixture, it selects the scan.
+
+15
+00:01:02,600 --> 00:01:07,733
+A separate evaluator checks the findings before
+a release can reach human review.
+
+16
+00:01:08,467 --> 00:01:14,000
+In the simulation, the new test results put
+Jetson at 31.4 milliseconds.
+
+17
+00:01:14,200 --> 00:01:18,867
+The Jira audit kept both decisions, and the
+final approval stayed with a person.
+
+18
+00:01:19,600 --> 00:01:24,833
+I called the production verify release tool from
+an external M C P client.
+
+19
+00:01:25,033 --> 00:01:31,100
+It returned the same corrected snapshot,
+agreement between evaluators, and nine accepted
+
+20
+00:01:31,100 --> 00:01:32,600
+evidence I Ds.
+
+21
+00:01:33,333 --> 00:01:43,733
+On a Mac, I ran the same model on the CPU. The
+redundant export reached 20.750 ms at p95.
+
+22
+00:01:43,933 --> 00:01:53,400
+That exceeded the 4 ms policy. The corrected
+export dropped to 1.754 ms. Each variant ran
+
+23
+00:01:53,400 --> 00:01:54,567
+300 times.
+
+24
+00:01:55,300 --> 00:02:02,933
+Use the Atlassian Forge install link to open
+ProofGraph AI. Try the Jira demo and inspect a
+
+25
+00:02:02,933 --> 00:02:03,833
+decision yourself.
+
+26
+00:02:04,033 --> 00:02:07,800
+The evidence is reviewable. The approval is
+yours.

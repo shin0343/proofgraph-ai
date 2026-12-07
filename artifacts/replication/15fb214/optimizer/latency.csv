@@ -1,0 +1,1801 @@
+size,distribution,method,repetition,ms,scanned,oracleRows,selected,adapted
+100,sparse,single-pass scan,0,0.23591699999997218,100,100,full-scan,false
+100,sparse,release index,0,0.23637499999949796,12,100,release-index,false
+100,sparse,static requirement index,0,0.23554199999944103,2,100,requirement-index,false
+100,sparse,frozen optimizer,0,0.2764999999999418,100,100,full-scan,false
+100,sparse,adaptive optimizer,0,0.2645839999995587,2,100,requirement-index,true
+100,sparse,standalone oracle,0,0.11787499999991269,0,100,reference,false
+100,sparse,release index,1,0.2491250000002765,12,100,release-index,false
+100,sparse,static requirement index,1,0.24141699999927368,2,100,requirement-index,false
+100,sparse,frozen optimizer,1,0.22683300000062445,100,100,full-scan,false
+100,sparse,adaptive optimizer,1,0.2170830000004571,2,100,requirement-index,true
+100,sparse,standalone oracle,1,0.101833999999144,0,100,reference,false
+100,sparse,single-pass scan,1,0.20612499999970169,100,100,full-scan,false
+100,sparse,static requirement index,2,0.20183300000007875,2,100,requirement-index,false
+100,sparse,frozen optimizer,2,0.2029999999995198,100,100,full-scan,false
+100,sparse,adaptive optimizer,2,0.20262499999989814,2,100,requirement-index,true
+100,sparse,standalone oracle,2,0.10204200000043784,0,100,reference,false
+100,sparse,single-pass scan,2,0.20941600000060134,100,100,full-scan,false
+100,sparse,release index,2,0.2060830000000351,12,100,release-index,false
+100,sparse,frozen optimizer,3,0.21308399999998073,100,100,full-scan,false
+100,sparse,adaptive optimizer,3,0.21512499999971624,2,100,requirement-index,true
+100,sparse,standalone oracle,3,0.1066659999996773,0,100,reference,false
+100,sparse,single-pass scan,3,0.21820800000023155,100,100,full-scan,false
+100,sparse,release index,3,0.2150419999998121,12,100,release-index,false
+100,sparse,static requirement index,3,0.20829200000025594,2,100,requirement-index,false
+100,sparse,adaptive optimizer,4,0.21145900000010442,2,100,requirement-index,true
+100,sparse,standalone oracle,4,0.10554099999990285,0,100,reference,false
+100,sparse,single-pass scan,4,0.21525000000019645,100,100,full-scan,false
+100,sparse,release index,4,0.21337499999935972,12,100,release-index,false
+100,sparse,static requirement index,4,0.21345800000017334,2,100,requirement-index,false
+100,sparse,frozen optimizer,4,0.2154579999996713,100,100,full-scan,false
+100,sparse,standalone oracle,5,0.10908399999971152,0,100,reference,false
+100,sparse,single-pass scan,5,0.21600000000034925,100,100,full-scan,false
+100,sparse,release index,5,0.21466600000076141,12,100,release-index,false
+100,sparse,static requirement index,5,0.21625000000040018,2,100,requirement-index,false
+100,sparse,frozen optimizer,5,0.21629099999972823,100,100,full-scan,false
+100,sparse,adaptive optimizer,5,0.214125000000422,2,100,requirement-index,true
+100,sparse,single-pass scan,6,0.21450000000004366,100,100,full-scan,false
+100,sparse,release index,6,0.2176659999995536,12,100,release-index,false
+100,sparse,static requirement index,6,0.21979099999953178,2,100,requirement-index,false
+100,sparse,frozen optimizer,6,0.2187080000003334,100,100,full-scan,false
+100,sparse,adaptive optimizer,6,0.21254200000021228,2,100,requirement-index,true
+100,sparse,standalone oracle,6,0.27329199999985576,0,100,reference,false
+100,sparse,release index,7,0.25275000000056025,12,100,release-index,false
+100,sparse,static requirement index,7,0.2220419999994192,2,100,requirement-index,false
+100,sparse,frozen optimizer,7,0.22016700000040146,100,100,full-scan,false
+100,sparse,adaptive optimizer,7,0.2172500000006039,2,100,requirement-index,true
+100,sparse,standalone oracle,7,0.10712500000045111,0,100,reference,false
+100,sparse,single-pass scan,7,0.22100000000045839,100,100,full-scan,false
+100,sparse,static requirement index,8,0.21595799999977316,2,100,requirement-index,false
+100,sparse,frozen optimizer,8,0.2174169999998412,100,100,full-scan,false
+100,sparse,adaptive optimizer,8,0.2179999999998472,2,100,requirement-index,true
+100,sparse,standalone oracle,8,0.11962500000026921,0,100,reference,false
+100,sparse,single-pass scan,8,0.23387499999989814,100,100,full-scan,false
+100,sparse,release index,8,0.22225000000071304,12,100,release-index,false
+100,sparse,frozen optimizer,9,0.2212920000001759,100,100,full-scan,false
+100,sparse,adaptive optimizer,9,0.22566600000027393,2,100,requirement-index,true
+100,sparse,standalone oracle,9,0.11345799999980954,0,100,reference,false
+100,sparse,single-pass scan,9,0.22670800000014424,100,100,full-scan,false
+100,sparse,release index,9,0.22945900000013353,12,100,release-index,false
+100,sparse,static requirement index,9,0.22508300000026793,2,100,requirement-index,false
+100,sparse,adaptive optimizer,10,0.22954200000003766,2,100,requirement-index,true
+100,sparse,standalone oracle,10,0.11370799999986048,0,100,reference,false
+100,sparse,single-pass scan,10,0.23045799999999872,100,100,full-scan,false
+100,sparse,release index,10,0.22895900000003166,12,100,release-index,false
+100,sparse,static requirement index,10,0.229750000000422,2,100,requirement-index,false
+100,sparse,frozen optimizer,10,0.2303329999995185,100,100,full-scan,false
+100,sparse,standalone oracle,11,0.11379200000010314,0,100,reference,false
+100,sparse,single-pass scan,11,0.2314169999999649,100,100,full-scan,false
+100,sparse,release index,11,0.22937499999989086,12,100,release-index,false
+100,sparse,static requirement index,11,0.22908300000017334,2,100,requirement-index,false
+100,sparse,frozen optimizer,11,0.23024999999961437,100,100,full-scan,false
+100,sparse,adaptive optimizer,11,0.22933300000022427,2,100,requirement-index,true
+100,sparse,single-pass scan,12,0.23029099999985192,100,100,full-scan,false
+100,sparse,release index,12,0.22912499999983993,12,100,release-index,false
+100,sparse,static requirement index,12,0.22937499999989086,2,100,requirement-index,false
+100,sparse,frozen optimizer,12,0.2302079999999478,100,100,full-scan,false
+100,sparse,adaptive optimizer,12,0.23320800000055897,2,100,requirement-index,true
+100,sparse,standalone oracle,12,0.11395900000024994,0,100,reference,false
+100,sparse,release index,13,0.22925000000032014,12,100,release-index,false
+100,sparse,static requirement index,13,0.2287079999996422,2,100,requirement-index,false
+100,sparse,frozen optimizer,13,0.22987499999999272,100,100,full-scan,false
+100,sparse,adaptive optimizer,13,0.22845799999959127,2,100,requirement-index,true
+100,sparse,standalone oracle,13,0.11333400000057736,0,100,reference,false
+100,sparse,single-pass scan,13,0.23025000000052387,100,100,full-scan,false
+100,sparse,static requirement index,14,0.2285410000004049,2,100,requirement-index,false
+100,sparse,frozen optimizer,14,0.2304999999996653,100,100,full-scan,false
+100,sparse,adaptive optimizer,14,0.2358329999997295,2,100,requirement-index,true
+100,sparse,standalone oracle,14,0.11304099999961181,0,100,reference,false
+100,sparse,single-pass scan,14,0.2552089999999225,100,100,full-scan,false
+100,sparse,release index,14,0.23770800000056624,12,100,release-index,false
+100,sparse,frozen optimizer,15,0.21199999999953434,100,100,full-scan,false
+100,sparse,adaptive optimizer,15,0.20675000000028376,2,100,requirement-index,true
+100,sparse,standalone oracle,15,0.10170899999957328,0,100,reference,false
+100,sparse,single-pass scan,15,0.20779200000015408,100,100,full-scan,false
+100,sparse,release index,15,0.2072920000000522,12,100,release-index,false
+100,sparse,static requirement index,15,0.20558299999993324,2,100,requirement-index,false
+100,sparse,adaptive optimizer,16,0.2047499999998763,2,100,requirement-index,true
+100,sparse,standalone oracle,16,0.10112500000013824,0,100,reference,false
+100,sparse,single-pass scan,16,0.21262500000011642,100,100,full-scan,false
+100,sparse,release index,16,0.20691599999918253,12,100,release-index,false
+100,sparse,static requirement index,16,0.20962499999950523,2,100,requirement-index,false
+100,sparse,frozen optimizer,16,0.21287500000016735,100,100,full-scan,false
+100,sparse,standalone oracle,17,0.10750000000007276,0,100,reference,false
+100,sparse,single-pass scan,17,0.21433300000080635,100,100,full-scan,false
+100,sparse,release index,17,0.21312499999930878,12,100,release-index,false
+100,sparse,static requirement index,17,0.21495800000047893,2,100,requirement-index,false
+100,sparse,frozen optimizer,17,0.23079199999938282,100,100,full-scan,false
+100,sparse,adaptive optimizer,17,0.2206659999992553,2,100,requirement-index,true
+100,sparse,single-pass scan,18,0.21854199999961565,100,100,full-scan,false
+100,sparse,release index,18,0.22174999999970169,12,100,release-index,false
+100,sparse,static requirement index,18,0.2172920000002705,2,100,requirement-index,false
+100,sparse,frozen optimizer,18,0.2239159999999174,100,100,full-scan,false
+100,sparse,adaptive optimizer,18,0.21958399999948597,2,100,requirement-index,true
+100,sparse,standalone oracle,18,0.1108749999993961,0,100,reference,false
+100,sparse,release index,19,0.22049999999944703,12,100,release-index,false
+100,sparse,static requirement index,19,0.21679200000016863,2,100,requirement-index,false
+100,sparse,frozen optimizer,19,0.22266700000000128,100,100,full-scan,false
+100,sparse,adaptive optimizer,19,0.2264999999997599,2,100,requirement-index,true
+100,sparse,standalone oracle,19,0.11320799999975861,0,100,reference,false
+100,sparse,single-pass scan,19,0.2218749999992724,100,100,full-scan,false
+100,sparse,static requirement index,20,0.2266669999999067,2,100,requirement-index,false
+100,sparse,frozen optimizer,20,0.21945899999991525,100,100,full-scan,false
+100,sparse,adaptive optimizer,20,0.21699999999964348,2,100,requirement-index,true
+100,sparse,standalone oracle,20,0.11074999999982538,0,100,reference,false
+100,sparse,single-pass scan,20,0.2274170000000595,100,100,full-scan,false
+100,sparse,release index,20,0.2200410000004922,12,100,release-index,false
+100,sparse,frozen optimizer,21,0.2202079999997295,100,100,full-scan,false
+100,sparse,adaptive optimizer,21,0.2172500000006039,2,100,requirement-index,true
+100,sparse,standalone oracle,21,0.1101249999992433,0,100,reference,false
+100,sparse,single-pass scan,21,0.22358299999996234,100,100,full-scan,false
+100,sparse,release index,21,0.22308399999928952,12,100,release-index,false
+100,sparse,static requirement index,21,0.21791599999960454,2,100,requirement-index,false
+100,sparse,adaptive optimizer,22,0.218166999999994,2,100,requirement-index,true
+100,sparse,standalone oracle,22,0.10812499999974534,0,100,reference,false
+100,sparse,single-pass scan,22,0.21937500000058208,100,100,full-scan,false
+100,sparse,release index,22,0.21841700000004494,12,100,release-index,false
+100,sparse,static requirement index,22,0.21720900000036636,2,100,requirement-index,false
+100,sparse,frozen optimizer,22,0.21983300000010786,100,100,full-scan,false
+100,sparse,standalone oracle,23,0.13341600000057952,0,100,reference,false
+100,sparse,single-pass scan,23,0.2581669999999576,100,100,full-scan,false
+100,sparse,release index,23,0.23400000000037835,12,100,release-index,false
+100,sparse,static requirement index,23,0.22791699999925186,2,100,requirement-index,false
+100,sparse,frozen optimizer,23,0.22545899999931862,100,100,full-scan,false
+100,sparse,adaptive optimizer,23,0.22325000000000728,2,100,requirement-index,true
+100,sparse,single-pass scan,24,0.2251669999996011,100,100,full-scan,false
+100,sparse,release index,24,0.22954200000003766,12,100,release-index,false
+100,sparse,static requirement index,24,0.2301660000002812,2,100,requirement-index,false
+100,sparse,frozen optimizer,24,0.23204100000020844,100,100,full-scan,false
+100,sparse,adaptive optimizer,24,0.23558300000058807,2,100,requirement-index,true
+100,sparse,standalone oracle,24,0.11700000000018917,0,100,reference,false
+100,dense-slice,single-pass scan,0,0.24041699999997945,100,100,full-scan,false
+100,dense-slice,release index,0,0.23904099999981554,91,100,release-index,false
+100,dense-slice,static requirement index,0,0.235541000000012,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,0,0.23799999999937427,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,0,0.23645899999974063,2,100,requirement-index,true
+100,dense-slice,standalone oracle,0,0.140625,0,100,reference,false
+100,dense-slice,release index,1,0.2367500000000291,91,100,release-index,false
+100,dense-slice,static requirement index,1,0.2352499999997235,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,1,0.2364579999994021,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,1,0.23412499999994907,2,100,requirement-index,true
+100,dense-slice,standalone oracle,1,0.11750000000029104,0,100,reference,false
+100,dense-slice,single-pass scan,1,0.24400000000059663,100,100,full-scan,false
+100,dense-slice,static requirement index,2,0.23716700000022684,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,2,0.23775000000023283,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,2,0.23391700000047422,2,100,requirement-index,true
+100,dense-slice,standalone oracle,2,0.11558299999978772,0,100,reference,false
+100,dense-slice,single-pass scan,2,0.2371659999998883,100,100,full-scan,false
+100,dense-slice,release index,2,0.24099999999998545,91,100,release-index,false
+100,dense-slice,frozen optimizer,3,0.23804200000085984,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,3,0.24549999999999272,2,100,requirement-index,true
+100,dense-slice,standalone oracle,3,0.11683400000038091,0,100,reference,false
+100,dense-slice,single-pass scan,3,0.23874999999952706,100,100,full-scan,false
+100,dense-slice,release index,3,0.2413750000005166,91,100,release-index,false
+100,dense-slice,static requirement index,3,0.237833999999566,2,100,requirement-index,false
+100,dense-slice,adaptive optimizer,4,0.23820899999918765,2,100,requirement-index,true
+100,dense-slice,standalone oracle,4,0.12041700000008859,0,100,reference,false
+100,dense-slice,single-pass scan,4,0.24145800000042072,100,100,full-scan,false
+100,dense-slice,release index,4,0.24545800000032614,91,100,release-index,false
+100,dense-slice,static requirement index,4,0.25900000000001455,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,4,0.23829200000000128,100,100,full-scan,false
+100,dense-slice,standalone oracle,5,0.11720800000057352,0,100,reference,false
+100,dense-slice,single-pass scan,5,0.2390000000004875,100,100,full-scan,false
+100,dense-slice,release index,5,0.2376250000006621,91,100,release-index,false
+100,dense-slice,static requirement index,5,0.23683299999993324,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,5,0.2376670000003287,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,5,0.23483299999952578,2,100,requirement-index,true
+100,dense-slice,single-pass scan,6,0.2351250000001528,100,100,full-scan,false
+100,dense-slice,release index,6,0.2344169999996666,91,100,release-index,false
+100,dense-slice,static requirement index,6,0.23300000000017462,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,6,0.23416699999961565,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,6,0.23283300000002782,2,100,requirement-index,true
+100,dense-slice,standalone oracle,6,0.11612499999955617,0,100,reference,false
+100,dense-slice,release index,7,0.2391670000006343,91,100,release-index,false
+100,dense-slice,static requirement index,7,0.23833300000023883,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,7,0.23779199999989942,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,7,0.23341699999946286,2,100,requirement-index,true
+100,dense-slice,standalone oracle,7,0.11566700000003038,0,100,reference,false
+100,dense-slice,single-pass scan,7,0.23483299999952578,100,100,full-scan,false
+100,dense-slice,static requirement index,8,0.2342499999995198,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,8,0.23429200000009587,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,8,0.23949999999967986,2,100,requirement-index,true
+100,dense-slice,standalone oracle,8,0.11612500000046566,0,100,reference,false
+100,dense-slice,single-pass scan,8,0.23454099999980826,100,100,full-scan,false
+100,dense-slice,release index,8,0.23395799999980227,91,100,release-index,false
+100,dense-slice,frozen optimizer,9,0.23420899999928224,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,9,0.23479199999928824,2,100,requirement-index,true
+100,dense-slice,standalone oracle,9,0.11574999999993452,0,100,reference,false
+100,dense-slice,single-pass scan,9,0.23725000000013097,100,100,full-scan,false
+100,dense-slice,release index,9,0.2446250000002692,91,100,release-index,false
+100,dense-slice,static requirement index,9,0.23387499999989814,2,100,requirement-index,false
+100,dense-slice,adaptive optimizer,10,0.23654199999964476,2,100,requirement-index,true
+100,dense-slice,standalone oracle,10,0.11537500000031287,0,100,reference,false
+100,dense-slice,single-pass scan,10,0.2338339999996606,100,100,full-scan,false
+100,dense-slice,release index,10,0.23550000000068394,91,100,release-index,false
+100,dense-slice,static requirement index,10,0.23375000000032742,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,10,0.2345839999998134,100,100,full-scan,false
+100,dense-slice,standalone oracle,11,0.11629199999970297,0,100,reference,false
+100,dense-slice,single-pass scan,11,0.23479200000019773,100,100,full-scan,false
+100,dense-slice,release index,11,0.23449999999957072,91,100,release-index,false
+100,dense-slice,static requirement index,11,0.2343330000003334,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,11,0.23729099999945902,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,11,0.2345000000004802,2,100,requirement-index,true
+100,dense-slice,single-pass scan,12,0.23404200000004494,100,100,full-scan,false
+100,dense-slice,release index,12,0.2662909999999101,91,100,release-index,false
+100,dense-slice,static requirement index,12,0.22791700000016135,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,12,0.22000000000025466,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,12,0.2113339999996242,2,100,requirement-index,true
+100,dense-slice,standalone oracle,12,0.10487499999999272,0,100,reference,false
+100,dense-slice,release index,13,0.21299999999973807,91,100,release-index,false
+100,dense-slice,static requirement index,13,0.2117500000003929,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,13,0.2097089999997479,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,13,0.21008400000027905,2,100,requirement-index,true
+100,dense-slice,standalone oracle,13,0.1037079999996422,0,100,reference,false
+100,dense-slice,single-pass scan,13,0.21641700000054698,100,100,full-scan,false
+100,dense-slice,static requirement index,14,0.21683300000040617,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,14,0.21483299999999872,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,14,0.21795899999960966,2,100,requirement-index,true
+100,dense-slice,standalone oracle,14,0.10691700000006676,0,100,reference,false
+100,dense-slice,single-pass scan,14,0.21783400000003894,100,100,full-scan,false
+100,dense-slice,release index,14,0.22766700000011042,91,100,release-index,false
+100,dense-slice,frozen optimizer,15,0.2257500000005166,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,15,0.21925000000010186,2,100,requirement-index,true
+100,dense-slice,standalone oracle,15,0.11070800000015879,0,100,reference,false
+100,dense-slice,single-pass scan,15,0.22766700000011042,100,100,full-scan,false
+100,dense-slice,release index,15,0.22283400000014808,91,100,release-index,false
+100,dense-slice,static requirement index,15,0.22383300000001327,2,100,requirement-index,false
+100,dense-slice,adaptive optimizer,16,0.2224580000001879,2,100,requirement-index,true
+100,dense-slice,standalone oracle,16,0.10991699999976845,0,100,reference,false
+100,dense-slice,single-pass scan,16,0.22291599999971368,100,100,full-scan,false
+100,dense-slice,release index,16,0.22279100000014296,91,100,release-index,false
+100,dense-slice,static requirement index,16,0.22783400000025722,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,16,0.22249999999985448,100,100,full-scan,false
+100,dense-slice,standalone oracle,17,0.1101250000001528,0,100,reference,false
+100,dense-slice,single-pass scan,17,0.22625000000061846,100,100,full-scan,false
+100,dense-slice,release index,17,0.2214159999994081,91,100,release-index,false
+100,dense-slice,static requirement index,17,0.22174999999970169,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,17,0.22191599999950995,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,17,0.3828750000002401,2,100,requirement-index,true
+100,dense-slice,single-pass scan,18,0.22150000000056025,100,100,full-scan,false
+100,dense-slice,release index,18,0.2218750000001819,91,100,release-index,false
+100,dense-slice,static requirement index,18,0.2209579999998823,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,18,0.22141600000031758,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,18,0.22212499999932334,2,100,requirement-index,true
+100,dense-slice,standalone oracle,18,0.10991700000067794,0,100,reference,false
+100,dense-slice,release index,19,0.22241699999995035,91,100,release-index,false
+100,dense-slice,static requirement index,19,0.22154200000022684,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,19,0.22404199999982666,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,19,0.222208999999566,2,100,requirement-index,true
+100,dense-slice,standalone oracle,19,0.10995899999943504,0,100,reference,false
+100,dense-slice,single-pass scan,19,0.2218750000001819,100,100,full-scan,false
+100,dense-slice,static requirement index,20,0.22191699999984849,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,20,0.22149999999965075,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,20,0.22524999999950523,2,100,requirement-index,true
+100,dense-slice,standalone oracle,20,0.10987500000010186,0,100,reference,false
+100,dense-slice,single-pass scan,20,0.22224999999980355,100,100,full-scan,false
+100,dense-slice,release index,20,0.22195800000008603,91,100,release-index,false
+100,dense-slice,frozen optimizer,21,0.22470799999973678,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,21,0.2258750000000873,2,100,requirement-index,true
+100,dense-slice,standalone oracle,21,0.10950000000048021,0,100,reference,false
+100,dense-slice,single-pass scan,21,0.2217080000000351,100,100,full-scan,false
+100,dense-slice,release index,21,0.22495900000012625,91,100,release-index,false
+100,dense-slice,static requirement index,21,0.22225000000071304,2,100,requirement-index,false
+100,dense-slice,adaptive optimizer,22,0.22124999999959982,2,100,requirement-index,true
+100,dense-slice,standalone oracle,22,0.10929099999975733,0,100,reference,false
+100,dense-slice,single-pass scan,22,0.2218749999992724,100,100,full-scan,false
+100,dense-slice,release index,22,0.22191699999984849,91,100,release-index,false
+100,dense-slice,static requirement index,22,0.2327500000001237,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,22,0.22208300000056624,100,100,full-scan,false
+100,dense-slice,standalone oracle,23,0.10983299999952578,0,100,reference,false
+100,dense-slice,single-pass scan,23,0.2218750000001819,100,100,full-scan,false
+100,dense-slice,release index,23,0.22258400000009715,91,100,release-index,false
+100,dense-slice,static requirement index,23,0.22133299999950395,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,23,0.22212500000023283,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,23,0.2217080000000351,2,100,requirement-index,true
+100,dense-slice,single-pass scan,24,0.2215409999998883,100,100,full-scan,false
+100,dense-slice,release index,24,0.22149999999965075,91,100,release-index,false
+100,dense-slice,static requirement index,24,0.22199999999975262,2,100,requirement-index,false
+100,dense-slice,frozen optimizer,24,0.22145799999998417,100,100,full-scan,false
+100,dense-slice,adaptive optimizer,24,0.22212500000023283,2,100,requirement-index,true
+100,dense-slice,standalone oracle,24,0.10983300000043528,0,100,reference,false
+100,sparse-wide,single-pass scan,0,1.3604999999997744,100,900,full-scan,false
+100,sparse-wide,release index,0,1.360250000000633,12,900,release-index,false
+100,sparse-wide,static requirement index,0,1.3669169999993755,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,0,1.3630000000002838,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,0,1.3579170000002705,12,900,release-index,true
+100,sparse-wide,standalone oracle,0,0.6751659999999902,0,900,reference,false
+100,sparse-wide,release index,1,1.5485829999997804,12,900,release-index,false
+100,sparse-wide,static requirement index,1,1.373500000000604,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,1,1.4505419999995866,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,1,1.4928749999999127,12,900,release-index,true
+100,sparse-wide,standalone oracle,1,0.726875000000291,0,900,reference,false
+100,sparse-wide,single-pass scan,1,1.4724169999999503,100,900,full-scan,false
+100,sparse-wide,static requirement index,2,1.45049999999992,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,2,1.4233750000003056,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,2,1.3247910000000047,12,900,release-index,true
+100,sparse-wide,standalone oracle,2,0.6633750000000873,0,900,reference,false
+100,sparse-wide,single-pass scan,2,1.368959000000359,100,900,full-scan,false
+100,sparse-wide,release index,2,1.3997499999995853,12,900,release-index,false
+100,sparse-wide,frozen optimizer,3,1.400416000000405,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,3,1.4002499999996871,12,900,release-index,true
+100,sparse-wide,standalone oracle,3,0.6956669999999576,0,900,reference,false
+100,sparse-wide,single-pass scan,3,1.3964160000004995,100,900,full-scan,false
+100,sparse-wide,release index,3,1.3007079999997586,12,900,release-index,false
+100,sparse-wide,static requirement index,3,1.2756670000007944,12,900,requirement-index,false
+100,sparse-wide,adaptive optimizer,4,1.3375829999995403,12,900,release-index,true
+100,sparse-wide,standalone oracle,4,0.668416999999863,0,900,reference,false
+100,sparse-wide,single-pass scan,4,1.3564589999996315,100,900,full-scan,false
+100,sparse-wide,release index,4,1.3360419999999067,12,900,release-index,false
+100,sparse-wide,static requirement index,4,1.4842920000000959,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,4,1.3129169999992882,100,900,full-scan,false
+100,sparse-wide,standalone oracle,5,0.642957999999453,0,900,reference,false
+100,sparse-wide,single-pass scan,5,1.3377500000005966,100,900,full-scan,false
+100,sparse-wide,release index,5,1.3610410000001139,12,900,release-index,false
+100,sparse-wide,static requirement index,5,1.372957999999926,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,5,1.3770000000004075,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,5,1.374416999999994,12,900,release-index,true
+100,sparse-wide,single-pass scan,6,1.4199589999998352,100,900,full-scan,false
+100,sparse-wide,release index,6,1.3645000000005894,12,900,release-index,false
+100,sparse-wide,static requirement index,6,1.3892079999995985,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,6,1.4324169999999867,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,6,1.4561659999999392,12,900,release-index,true
+100,sparse-wide,standalone oracle,6,0.7220829999996567,0,900,reference,false
+100,sparse-wide,release index,7,1.4522079999997004,12,900,release-index,false
+100,sparse-wide,static requirement index,7,1.4751249999999345,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,7,1.3227079999996931,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,7,1.4110840000003009,12,900,release-index,true
+100,sparse-wide,standalone oracle,7,0.7079579999999623,0,900,reference,false
+100,sparse-wide,single-pass scan,7,1.438333000000057,100,900,full-scan,false
+100,sparse-wide,static requirement index,8,1.4028749999997672,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,8,1.3986249999998108,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,8,1.5261669999999867,12,900,release-index,true
+100,sparse-wide,standalone oracle,8,0.666957999999795,0,900,reference,false
+100,sparse-wide,single-pass scan,8,1.397541999999703,100,900,full-scan,false
+100,sparse-wide,release index,8,1.423374999999396,12,900,release-index,false
+100,sparse-wide,frozen optimizer,9,1.4248749999997017,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,9,1.421249999999418,12,900,release-index,true
+100,sparse-wide,standalone oracle,9,0.7093330000006972,0,900,reference,false
+100,sparse-wide,single-pass scan,9,1.4245829999999842,100,900,full-scan,false
+100,sparse-wide,release index,9,1.4157500000001164,12,900,release-index,false
+100,sparse-wide,static requirement index,9,1.2667080000001079,12,900,requirement-index,false
+100,sparse-wide,adaptive optimizer,10,1.2672499999998763,12,900,release-index,true
+100,sparse-wide,standalone oracle,10,0.6452079999999114,0,900,reference,false
+100,sparse-wide,single-pass scan,10,1.3237079999998969,100,900,full-scan,false
+100,sparse-wide,release index,10,1.3298750000003565,12,900,release-index,false
+100,sparse-wide,static requirement index,10,1.3317919999999503,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,10,1.3296659999996336,100,900,full-scan,false
+100,sparse-wide,standalone oracle,11,0.6617079999996349,0,900,reference,false
+100,sparse-wide,single-pass scan,11,1.3676249999998618,100,900,full-scan,false
+100,sparse-wide,release index,11,1.4268330000004426,12,900,release-index,false
+100,sparse-wide,static requirement index,11,1.45575000000008,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,11,1.4317909999999756,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,11,1.458082999999533,12,900,release-index,true
+100,sparse-wide,single-pass scan,12,1.459791999999652,100,900,full-scan,false
+100,sparse-wide,release index,12,1.4720839999999953,12,900,release-index,false
+100,sparse-wide,static requirement index,12,1.2871670000004087,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,12,1.321125000000393,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,12,1.3366249999999127,12,900,release-index,true
+100,sparse-wide,standalone oracle,12,0.6626249999999345,0,900,reference,false
+100,sparse-wide,release index,13,1.3322499999994761,12,900,release-index,false
+100,sparse-wide,static requirement index,13,1.3282500000004802,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,13,1.3277909999997064,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,13,1.4494590000003882,12,900,release-index,true
+100,sparse-wide,standalone oracle,13,0.6462499999997817,0,900,reference,false
+100,sparse-wide,single-pass scan,13,1.2944589999997334,100,900,full-scan,false
+100,sparse-wide,static requirement index,14,1.315375000000131,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,14,1.3310410000003685,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,14,1.3377919999993537,12,900,release-index,true
+100,sparse-wide,standalone oracle,14,0.6606250000004366,0,900,reference,false
+100,sparse-wide,single-pass scan,14,1.3381250000002183,100,900,full-scan,false
+100,sparse-wide,release index,14,1.3664580000004207,12,900,release-index,false
+100,sparse-wide,frozen optimizer,15,1.3319590000000971,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,15,1.3876660000005359,12,900,release-index,true
+100,sparse-wide,standalone oracle,15,0.7018339999995078,0,900,reference,false
+100,sparse-wide,single-pass scan,15,1.4147089999996751,100,900,full-scan,false
+100,sparse-wide,release index,15,1.4358750000001237,12,900,release-index,false
+100,sparse-wide,static requirement index,15,1.5394590000005337,12,900,requirement-index,false
+100,sparse-wide,adaptive optimizer,16,1.4017080000003261,12,900,release-index,true
+100,sparse-wide,standalone oracle,16,0.6966670000001614,0,900,reference,false
+100,sparse-wide,single-pass scan,16,1.4189580000002024,100,900,full-scan,false
+100,sparse-wide,release index,16,1.4519579999996495,12,900,release-index,false
+100,sparse-wide,static requirement index,16,1.4171249999999418,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,16,1.403874999999971,100,900,full-scan,false
+100,sparse-wide,standalone oracle,17,0.7264169999998558,0,900,reference,false
+100,sparse-wide,single-pass scan,17,1.4225420000002487,100,900,full-scan,false
+100,sparse-wide,release index,17,1.3302499999999782,12,900,release-index,false
+100,sparse-wide,static requirement index,17,1.3523329999998168,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,17,1.3778749999992215,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,17,1.4013749999994616,12,900,release-index,true
+100,sparse-wide,single-pass scan,18,1.4102080000002388,100,900,full-scan,false
+100,sparse-wide,release index,18,1.403957999999875,12,900,release-index,false
+100,sparse-wide,static requirement index,18,1.394999999999527,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,18,1.236084000000119,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,18,1.2620829999996204,12,900,release-index,true
+100,sparse-wide,standalone oracle,18,0.646708000000217,0,900,reference,false
+100,sparse-wide,release index,19,1.3072919999995065,12,900,release-index,false
+100,sparse-wide,static requirement index,19,1.3114159999995536,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,19,1.315375000000131,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,19,1.4342500000002474,12,900,release-index,true
+100,sparse-wide,standalone oracle,19,0.6560840000001917,0,900,reference,false
+100,sparse-wide,single-pass scan,19,1.327291999999943,100,900,full-scan,false
+100,sparse-wide,static requirement index,20,1.3770830000003116,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,20,1.4027920000007725,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,20,1.4130839999997988,12,900,release-index,true
+100,sparse-wide,standalone oracle,20,0.7163340000006428,0,900,reference,false
+100,sparse-wide,single-pass scan,20,1.4356250000000728,100,900,full-scan,false
+100,sparse-wide,release index,20,1.4489999999996144,12,900,release-index,false
+100,sparse-wide,frozen optimizer,21,1.404790999999932,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,21,1.3807919999999285,12,900,release-index,true
+100,sparse-wide,standalone oracle,21,0.692124999999578,0,900,reference,false
+100,sparse-wide,single-pass scan,21,1.3831249999993815,100,900,full-scan,false
+100,sparse-wide,release index,21,1.3637079999998605,12,900,release-index,false
+100,sparse-wide,static requirement index,21,1.3429999999998472,12,900,requirement-index,false
+100,sparse-wide,adaptive optimizer,22,1.3565829999997732,12,900,release-index,true
+100,sparse-wide,standalone oracle,22,0.694166999999652,0,900,reference,false
+100,sparse-wide,single-pass scan,22,1.4387909999995827,100,900,full-scan,false
+100,sparse-wide,release index,22,1.4295419999998558,12,900,release-index,false
+100,sparse-wide,static requirement index,22,1.4335000000000946,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,22,1.4354999999995925,100,900,full-scan,false
+100,sparse-wide,standalone oracle,23,0.708665999999539,0,900,reference,false
+100,sparse-wide,single-pass scan,23,1.4274590000004537,100,900,full-scan,false
+100,sparse-wide,release index,23,1.6062080000001515,12,900,release-index,false
+100,sparse-wide,static requirement index,23,1.2944170000000668,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,23,1.2833330000003116,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,23,1.299833000000035,12,900,release-index,true
+100,sparse-wide,single-pass scan,24,1.2829579999997804,100,900,full-scan,false
+100,sparse-wide,release index,24,1.2753339999999298,12,900,release-index,false
+100,sparse-wide,static requirement index,24,1.2756669999998849,12,900,requirement-index,false
+100,sparse-wide,frozen optimizer,24,1.265374999999949,100,900,full-scan,false
+100,sparse-wide,adaptive optimizer,24,1.372958999999355,12,900,release-index,true
+100,sparse-wide,standalone oracle,24,0.6666249999998399,0,900,reference,false
+1000,sparse,single-pass scan,0,0.23504200000024866,1000,1000,full-scan,false
+1000,sparse,release index,0,0.23262500000055297,12,1000,release-index,false
+1000,sparse,static requirement index,0,0.22908300000017334,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,0,0.23112500000024738,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,0,0.2281669999993028,2,1000,requirement-index,true
+1000,sparse,standalone oracle,0,0.11420799999996234,0,1000,reference,false
+1000,sparse,release index,1,0.22875000000021828,12,1000,release-index,false
+1000,sparse,static requirement index,1,0.24237499999981083,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,1,0.23366600000008475,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,1,0.22845799999959127,2,1000,requirement-index,true
+1000,sparse,standalone oracle,1,0.11458299999958399,0,1000,reference,false
+1000,sparse,single-pass scan,1,0.2314589999996315,1000,1000,full-scan,false
+1000,sparse,static requirement index,2,0.2290419999999358,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,2,0.2327500000001237,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,2,0.229167000000416,2,1000,requirement-index,true
+1000,sparse,standalone oracle,2,0.113999999999578,0,1000,reference,false
+1000,sparse,single-pass scan,2,0.23016699999971024,1000,1000,full-scan,false
+1000,sparse,release index,2,0.2290419999999358,12,1000,release-index,false
+1000,sparse,frozen optimizer,3,0.23170800000025338,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,3,0.22875000000021828,2,1000,requirement-index,true
+1000,sparse,standalone oracle,3,0.11437500000010914,0,1000,reference,false
+1000,sparse,single-pass scan,3,0.23208300000078452,1000,1000,full-scan,false
+1000,sparse,release index,3,0.4214160000001357,12,1000,release-index,false
+1000,sparse,static requirement index,3,0.26483399999960966,2,1000,requirement-index,false
+1000,sparse,adaptive optimizer,4,0.25020799999947485,2,1000,requirement-index,true
+1000,sparse,standalone oracle,4,0.1236670000007507,0,1000,reference,false
+1000,sparse,single-pass scan,4,0.2460000000000946,1000,1000,full-scan,false
+1000,sparse,release index,4,0.24579199999971024,12,1000,release-index,false
+1000,sparse,static requirement index,4,0.24866600000041217,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,4,0.2507919999998194,1000,1000,full-scan,false
+1000,sparse,standalone oracle,5,0.12291699999968841,0,1000,reference,false
+1000,sparse,single-pass scan,5,0.24887500000022555,1000,1000,full-scan,false
+1000,sparse,release index,5,0.2437499999996362,12,1000,release-index,false
+1000,sparse,static requirement index,5,0.24470899999960238,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,5,0.2470419999999649,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,5,0.24416699999983393,2,1000,requirement-index,true
+1000,sparse,single-pass scan,6,0.24575000000004366,1000,1000,full-scan,false
+1000,sparse,release index,6,0.24275000000034197,12,1000,release-index,false
+1000,sparse,static requirement index,6,0.24279200000000856,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,6,0.24549999999999272,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,6,0.24350000000049477,2,1000,requirement-index,true
+1000,sparse,standalone oracle,6,0.12095899999985704,0,1000,reference,false
+1000,sparse,release index,7,0.24399999999968713,12,1000,release-index,false
+1000,sparse,static requirement index,7,0.24345799999991868,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,7,0.24595899999985704,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,7,0.2430420000000595,2,1000,requirement-index,true
+1000,sparse,standalone oracle,7,0.12120799999956944,0,1000,reference,false
+1000,sparse,single-pass scan,7,0.2453749999995125,1000,1000,full-scan,false
+1000,sparse,static requirement index,8,0.24295900000015536,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,8,0.24658399999952962,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,8,0.24291600000015023,2,1000,requirement-index,true
+1000,sparse,standalone oracle,8,0.12237499999991996,0,1000,reference,false
+1000,sparse,single-pass scan,8,0.24529199999960838,1000,1000,full-scan,false
+1000,sparse,release index,8,0.24641700000029232,12,1000,release-index,false
+1000,sparse,frozen optimizer,9,0.2450410000001284,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,9,0.2949170000001686,2,1000,requirement-index,true
+1000,sparse,standalone oracle,9,0.11962500000026921,0,1000,reference,false
+1000,sparse,single-pass scan,9,0.26062499999989086,1000,1000,full-scan,false
+1000,sparse,release index,9,0.23633299999983137,12,1000,release-index,false
+1000,sparse,static requirement index,9,0.23487500000010186,2,1000,requirement-index,false
+1000,sparse,adaptive optimizer,10,0.23520799999914743,2,1000,requirement-index,true
+1000,sparse,standalone oracle,10,0.11649999999917782,0,1000,reference,false
+1000,sparse,single-pass scan,10,0.23670799999945302,1000,1000,full-scan,false
+1000,sparse,release index,10,0.23516700000072888,12,1000,release-index,false
+1000,sparse,static requirement index,10,0.23425000000042928,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,10,0.23637500000040745,1000,1000,full-scan,false
+1000,sparse,standalone oracle,11,0.11666699999932462,0,1000,reference,false
+1000,sparse,single-pass scan,11,0.25583300000016607,1000,1000,full-scan,false
+1000,sparse,release index,11,0.21829199999956472,12,1000,release-index,false
+1000,sparse,static requirement index,11,0.21212500000001455,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,11,0.21129100000052858,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,11,0.20691699999952107,2,1000,requirement-index,true
+1000,sparse,single-pass scan,12,0.21287500000016735,1000,1000,full-scan,false
+1000,sparse,release index,12,0.20737499999995634,12,1000,release-index,false
+1000,sparse,static requirement index,12,0.20766599999933533,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,12,0.21125000000029104,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,12,0.21033400000032998,2,1000,requirement-index,true
+1000,sparse,standalone oracle,12,0.10887499999989814,0,1000,reference,false
+1000,sparse,release index,13,0.2116249999999127,12,1000,release-index,false
+1000,sparse,static requirement index,13,0.21445799999946757,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,13,0.21741600000041217,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,13,0.2197920000007798,2,1000,requirement-index,true
+1000,sparse,standalone oracle,13,0.10912499999994907,0,1000,reference,false
+1000,sparse,single-pass scan,13,0.21749999999974534,1000,1000,full-scan,false
+1000,sparse,static requirement index,14,0.21987499999977445,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,14,0.22220799999922747,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,14,0.2189589999998134,2,1000,requirement-index,true
+1000,sparse,standalone oracle,14,0.109375,0,1000,reference,false
+1000,sparse,single-pass scan,14,0.22237500000028376,1000,1000,full-scan,false
+1000,sparse,release index,14,0.21954099999948085,12,1000,release-index,false
+1000,sparse,frozen optimizer,15,0.22154200000022684,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,15,0.21941700000024866,2,1000,requirement-index,true
+1000,sparse,standalone oracle,15,0.10924999999951979,0,1000,reference,false
+1000,sparse,single-pass scan,15,0.2224580000001879,1000,1000,full-scan,false
+1000,sparse,release index,15,0.2192910000003394,12,1000,release-index,false
+1000,sparse,static requirement index,15,0.21912500000053114,2,1000,requirement-index,false
+1000,sparse,adaptive optimizer,16,0.21920899999986432,2,1000,requirement-index,true
+1000,sparse,standalone oracle,16,0.10925000000042928,0,1000,reference,false
+1000,sparse,single-pass scan,16,0.22129099999983737,1000,1000,full-scan,false
+1000,sparse,release index,16,0.2188750000004802,12,1000,release-index,false
+1000,sparse,static requirement index,16,0.22016699999949196,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,16,0.22216699999989942,1000,1000,full-scan,false
+1000,sparse,standalone oracle,17,0.10883299999932206,0,1000,reference,false
+1000,sparse,single-pass scan,17,0.22299999999995634,1000,1000,full-scan,false
+1000,sparse,release index,17,0.2194999999992433,12,1000,release-index,false
+1000,sparse,static requirement index,17,0.21916700000019773,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,17,0.22212500000023283,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,17,0.21945899999991525,2,1000,requirement-index,true
+1000,sparse,single-pass scan,18,0.22225000000071304,1000,1000,full-scan,false
+1000,sparse,release index,18,0.22029199999997218,12,1000,release-index,false
+1000,sparse,static requirement index,18,0.22016700000040146,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,18,0.22395899999992253,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,18,0.21904199999971752,2,1000,requirement-index,true
+1000,sparse,standalone oracle,18,0.109375,0,1000,reference,false
+1000,sparse,release index,19,0.21920799999952578,12,1000,release-index,false
+1000,sparse,static requirement index,19,0.21945899999991525,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,19,0.26154200000019046,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,19,0.23083299999962037,2,1000,requirement-index,true
+1000,sparse,standalone oracle,19,0.1132500000003347,0,1000,reference,false
+1000,sparse,single-pass scan,19,0.22925000000032014,1000,1000,full-scan,false
+1000,sparse,static requirement index,20,0.22716700000000856,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,20,0.22791700000016135,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,20,0.23679100000026665,2,1000,requirement-index,true
+1000,sparse,standalone oracle,20,0.11245800000051531,0,1000,reference,false
+1000,sparse,single-pass scan,20,0.22825000000011642,1000,1000,full-scan,false
+1000,sparse,release index,20,0.22558399999979883,12,1000,release-index,false
+1000,sparse,frozen optimizer,21,0.22745799999938754,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,21,0.23212499999954161,2,1000,requirement-index,true
+1000,sparse,standalone oracle,21,0.1172500000002401,0,1000,reference,false
+1000,sparse,single-pass scan,21,0.23554200000035053,1000,1000,full-scan,false
+1000,sparse,release index,21,0.23312500000065484,12,1000,release-index,false
+1000,sparse,static requirement index,21,0.2335000000002765,2,1000,requirement-index,false
+1000,sparse,adaptive optimizer,22,0.23708299999998417,2,1000,requirement-index,true
+1000,sparse,standalone oracle,22,0.11954199999945558,0,1000,reference,false
+1000,sparse,single-pass scan,22,0.24175000000013824,1000,1000,full-scan,false
+1000,sparse,release index,22,0.24004100000001927,12,1000,release-index,false
+1000,sparse,static requirement index,22,0.23970900000040274,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,22,0.24229100000047765,1000,1000,full-scan,false
+1000,sparse,standalone oracle,23,0.11925000000064756,0,1000,reference,false
+1000,sparse,single-pass scan,23,0.24220900000000256,1000,1000,full-scan,false
+1000,sparse,release index,23,0.2406250000003638,12,1000,release-index,false
+1000,sparse,static requirement index,23,0.2395410000008269,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,23,0.24187499999970896,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,23,0.415207999998529,2,1000,requirement-index,true
+1000,sparse,single-pass scan,24,0.23712499999965075,1000,1000,full-scan,false
+1000,sparse,release index,24,0.23791699999856064,12,1000,release-index,false
+1000,sparse,static requirement index,24,0.2389579999999114,2,1000,requirement-index,false
+1000,sparse,frozen optimizer,24,0.2422499999993306,1000,1000,full-scan,false
+1000,sparse,adaptive optimizer,24,0.23891600000024482,2,1000,requirement-index,true
+1000,sparse,standalone oracle,24,0.11912499999925785,0,1000,reference,false
+1000,dense-slice,single-pass scan,0,0.23225000000093132,1000,1000,full-scan,false
+1000,dense-slice,release index,0,0.23191700000097626,991,1000,release-index,false
+1000,dense-slice,static requirement index,0,0.22716600000057952,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,0,0.23216599999977916,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,0,0.22904100000050676,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,0,0.11354099999880418,0,1000,reference,false
+1000,dense-slice,release index,1,0.23283300000002782,991,1000,release-index,false
+1000,dense-slice,static requirement index,1,0.2293340000014723,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,1,0.23120799999924202,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,1,0.22829099999944447,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,1,0.1132500000003347,0,1000,reference,false
+1000,dense-slice,single-pass scan,1,0.23179199999867706,1000,1000,full-scan,false
+1000,dense-slice,static requirement index,2,0.22712499999943248,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,2,0.23191700000097626,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,2,0.22700000000077125,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,2,0.1141669999997248,0,1000,reference,false
+1000,dense-slice,single-pass scan,2,0.23166700000001583,1000,1000,full-scan,false
+1000,dense-slice,release index,2,0.23075000000062573,991,1000,release-index,false
+1000,dense-slice,frozen optimizer,3,0.231458999998722,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,3,0.22804100000030303,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,3,0.11345799999980954,0,1000,reference,false
+1000,dense-slice,single-pass scan,3,0.2314170000008744,1000,1000,full-scan,false
+1000,dense-slice,release index,3,0.23245800000040617,991,1000,release-index,false
+1000,dense-slice,static requirement index,3,0.2264580000010028,2,1000,requirement-index,false
+1000,dense-slice,adaptive optimizer,4,0.26691700000083074,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,4,0.11508300000059535,0,1000,reference,false
+1000,dense-slice,single-pass scan,4,0.23383300000023155,1000,1000,full-scan,false
+1000,dense-slice,release index,4,0.22533300000031886,991,1000,release-index,false
+1000,dense-slice,static requirement index,4,0.22016699999949196,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,4,0.22537499999998545,1000,1000,full-scan,false
+1000,dense-slice,standalone oracle,5,0.1119170000001759,0,1000,reference,false
+1000,dense-slice,single-pass scan,5,0.22508299999935844,1000,1000,full-scan,false
+1000,dense-slice,release index,5,0.2257500000014261,991,1000,release-index,false
+1000,dense-slice,static requirement index,5,0.2193749999987631,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,5,0.22450000000026193,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,5,0.22108300000036252,2,1000,requirement-index,true
+1000,dense-slice,single-pass scan,6,0.22629199999937555,1000,1000,full-scan,false
+1000,dense-slice,release index,6,0.23229100000025937,991,1000,release-index,false
+1000,dense-slice,static requirement index,6,0.22554200000013225,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,6,0.22999999999956344,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,6,0.23041700000067067,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,6,0.12116600000081235,0,1000,reference,false
+1000,dense-slice,release index,7,0.24512500000128057,991,1000,release-index,false
+1000,dense-slice,static requirement index,7,0.24037499999940337,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,7,0.24420800000007148,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,7,0.23904200000106357,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,7,0.11974999999983993,0,1000,reference,false
+1000,dense-slice,single-pass scan,7,0.24504200000046694,1000,1000,full-scan,false
+1000,dense-slice,static requirement index,8,0.234375,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,8,0.2449159999996482,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,8,0.23595799999930023,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,8,0.11804200000005949,0,1000,reference,false
+1000,dense-slice,single-pass scan,8,0.23770900000090478,1000,1000,full-scan,false
+1000,dense-slice,release index,8,0.2389579999999114,991,1000,release-index,false
+1000,dense-slice,frozen optimizer,9,0.237833999999566,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,9,0.2352920000012091,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,9,0.11641699999927368,0,1000,reference,false
+1000,dense-slice,single-pass scan,9,0.23945800000001327,1000,1000,full-scan,false
+1000,dense-slice,release index,9,0.23766599999908067,991,1000,release-index,false
+1000,dense-slice,static requirement index,9,0.23433399999885296,2,1000,requirement-index,false
+1000,dense-slice,adaptive optimizer,10,0.2349580000009155,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,10,0.11779200000091805,0,1000,reference,false
+1000,dense-slice,single-pass scan,10,0.24020800000107556,1000,1000,full-scan,false
+1000,dense-slice,release index,10,0.24041599999873142,991,1000,release-index,false
+1000,dense-slice,static requirement index,10,0.23316700000032142,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,10,0.23729199999979755,1000,1000,full-scan,false
+1000,dense-slice,standalone oracle,11,0.11745800000062445,0,1000,reference,false
+1000,dense-slice,single-pass scan,11,0.2391669999997248,1000,1000,full-scan,false
+1000,dense-slice,release index,11,0.2382500000003347,991,1000,release-index,false
+1000,dense-slice,static requirement index,11,0.23366600000008475,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,11,0.24004099999910977,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,11,0.38191699999879347,2,1000,requirement-index,true
+1000,dense-slice,single-pass scan,12,0.22087499999906868,1000,1000,full-scan,false
+1000,dense-slice,release index,12,0.21270800000093004,991,1000,release-index,false
+1000,dense-slice,static requirement index,12,0.2075409999997646,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,12,0.21058300000004238,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,12,0.20729199999914272,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,12,0.10379199999988487,0,1000,reference,false
+1000,dense-slice,release index,13,0.21170900000106485,991,1000,release-index,false
+1000,dense-slice,static requirement index,13,0.20712499999899592,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,13,0.2139999999999418,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,13,0.20991700000013225,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,13,0.10670900000150141,0,1000,reference,false
+1000,dense-slice,single-pass scan,13,0.220208000000639,1000,1000,full-scan,false
+1000,dense-slice,static requirement index,14,0.21208300000034797,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,14,0.22329199999876437,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,14,0.21554199999991397,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,14,0.10958300000129384,0,1000,reference,false
+1000,dense-slice,single-pass scan,14,0.22512499999902502,1000,1000,full-scan,false
+1000,dense-slice,release index,14,0.22395800000049348,991,1000,release-index,false
+1000,dense-slice,frozen optimizer,15,0.22433300000011513,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,15,0.22066600000107428,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,15,0.11004200000024866,0,1000,reference,false
+1000,dense-slice,single-pass scan,15,0.22416599999996834,1000,1000,full-scan,false
+1000,dense-slice,release index,15,0.2246660000000702,991,1000,release-index,false
+1000,dense-slice,static requirement index,15,0.21954100000039034,2,1000,requirement-index,false
+1000,dense-slice,adaptive optimizer,16,0.21945799999957671,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,16,0.10929200000100536,0,1000,reference,false
+1000,dense-slice,single-pass scan,16,0.22383300000001327,1000,1000,full-scan,false
+1000,dense-slice,release index,16,0.22370799999953306,991,1000,release-index,false
+1000,dense-slice,static requirement index,16,0.21933399999943504,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,16,0.22374999999919964,1000,1000,full-scan,false
+1000,dense-slice,standalone oracle,17,0.10995800000091549,0,1000,reference,false
+1000,dense-slice,single-pass scan,17,0.22387500000149885,1000,1000,full-scan,false
+1000,dense-slice,release index,17,0.22395900000083202,991,1000,release-index,false
+1000,dense-slice,static requirement index,17,0.21912499999962165,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,17,0.22554200000013225,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,17,0.21941700000024866,2,1000,requirement-index,true
+1000,dense-slice,single-pass scan,18,0.223667000000205,1000,1000,full-scan,false
+1000,dense-slice,release index,18,0.22416700000030687,991,1000,release-index,false
+1000,dense-slice,static requirement index,18,0.2196669999993901,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,18,0.22470799999973678,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,18,0.2197919999998703,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,18,0.11029200000120909,0,1000,reference,false
+1000,dense-slice,release index,19,0.22433300000011513,991,1000,release-index,false
+1000,dense-slice,static requirement index,19,0.21966600000087055,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,19,0.2240829999991547,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,19,0.2193749999987631,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,19,0.11033400000087568,0,1000,reference,false
+1000,dense-slice,single-pass scan,19,0.2238340000003518,1000,1000,full-scan,false
+1000,dense-slice,static requirement index,20,0.2520830000012211,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,20,0.24158299999908195,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,20,0.2186249999995198,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,20,0.10895799999889277,0,1000,reference,false
+1000,dense-slice,single-pass scan,20,0.22258399999918765,1000,1000,full-scan,false
+1000,dense-slice,release index,20,0.22062499999992724,991,1000,release-index,false
+1000,dense-slice,frozen optimizer,21,0.2235000000000582,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,21,0.2172499999996944,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,21,0.10841699999946286,0,1000,reference,false
+1000,dense-slice,single-pass scan,21,0.2208329999994021,1000,1000,full-scan,false
+1000,dense-slice,release index,21,0.22175000000061118,991,1000,release-index,false
+1000,dense-slice,static requirement index,21,0.2196249999997235,2,1000,requirement-index,false
+1000,dense-slice,adaptive optimizer,22,0.22249999999985448,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,22,0.10908399999971152,0,1000,reference,false
+1000,dense-slice,single-pass scan,22,0.22808299999996962,1000,1000,full-scan,false
+1000,dense-slice,release index,22,0.2275420000005397,991,1000,release-index,false
+1000,dense-slice,static requirement index,22,0.22629199999937555,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,22,0.23058300000047893,1000,1000,full-scan,false
+1000,dense-slice,standalone oracle,23,0.11408399999891117,0,1000,reference,false
+1000,dense-slice,single-pass scan,23,0.2297920000000886,1000,1000,full-scan,false
+1000,dense-slice,release index,23,0.23208400000112306,991,1000,release-index,false
+1000,dense-slice,static requirement index,23,0.23041700000067067,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,23,0.23520800000005693,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,23,0.2297920000000886,2,1000,requirement-index,true
+1000,dense-slice,single-pass scan,24,0.23470799999995506,1000,1000,full-scan,false
+1000,dense-slice,release index,24,0.23433400000067195,991,1000,release-index,false
+1000,dense-slice,static requirement index,24,0.22966699999960838,2,1000,requirement-index,false
+1000,dense-slice,frozen optimizer,24,0.23445800000081363,1000,1000,full-scan,false
+1000,dense-slice,adaptive optimizer,24,0.22929199999998673,2,1000,requirement-index,true
+1000,dense-slice,standalone oracle,24,0.11508400000093388,0,1000,reference,false
+1000,sparse-wide,single-pass scan,0,1.4118330000001151,1000,9000,full-scan,false
+1000,sparse-wide,release index,0,1.4076249999998254,12,9000,release-index,false
+1000,sparse-wide,static requirement index,0,1.4174169999987498,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,0,1.4662499999994907,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,0,1.429707999999664,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,0,0.7302500000005239,0,9000,reference,false
+1000,sparse-wide,release index,1,1.4278329999997368,12,9000,release-index,false
+1000,sparse-wide,static requirement index,1,1.4033330000002024,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,1,1.4029580000005808,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,1,1.4039169999996375,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,1,0.7797499999996944,0,9000,reference,false
+1000,sparse-wide,single-pass scan,1,1.443583000000217,1000,9000,full-scan,false
+1000,sparse-wide,static requirement index,2,1.4362919999985024,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,2,1.4302079999997659,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,2,1.4335840000003373,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,2,0.715874999999869,0,9000,reference,false
+1000,sparse-wide,single-pass scan,2,1.4335420000006707,1000,9000,full-scan,false
+1000,sparse-wide,release index,2,1.4323750000003201,12,9000,release-index,false
+1000,sparse-wide,frozen optimizer,3,2.67120900000009,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,3,2.5071250000000873,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,3,0.7058340000003227,0,9000,reference,false
+1000,sparse-wide,single-pass scan,3,1.4166669999995065,1000,9000,full-scan,false
+1000,sparse-wide,release index,3,1.4205829999991693,12,9000,release-index,false
+1000,sparse-wide,static requirement index,3,1.4163749999988795,12,9000,requirement-index,false
+1000,sparse-wide,adaptive optimizer,4,1.4029170000012527,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,4,0.7043749999993452,0,9000,reference,false
+1000,sparse-wide,single-pass scan,4,1.413209000000279,1000,9000,full-scan,false
+1000,sparse-wide,release index,4,1.4280420000013692,12,9000,release-index,false
+1000,sparse-wide,static requirement index,4,1.393500000000131,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,4,1.4067080000004353,1000,9000,full-scan,false
+1000,sparse-wide,standalone oracle,5,0.6966670000001614,0,9000,reference,false
+1000,sparse-wide,single-pass scan,5,1.391791000000012,1000,9000,full-scan,false
+1000,sparse-wide,release index,5,1.3786249999993743,12,9000,release-index,false
+1000,sparse-wide,static requirement index,5,1.3665839999994205,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,5,1.3594590000011522,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,5,1.4011250000003201,12,9000,release-index,true
+1000,sparse-wide,single-pass scan,6,1.3740840000009484,1000,9000,full-scan,false
+1000,sparse-wide,release index,6,1.4280419999995502,12,9000,release-index,false
+1000,sparse-wide,static requirement index,6,1.4265419999992446,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,6,1.4307909999988624,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,6,1.4262920000001031,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,6,0.7148749999996653,0,9000,reference,false
+1000,sparse-wide,release index,7,1.4358749999992142,12,9000,release-index,false
+1000,sparse-wide,static requirement index,7,1.3444169999984297,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,7,1.3603340000008757,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,7,1.4425840000003518,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,7,0.7171670000006998,0,9000,reference,false
+1000,sparse-wide,single-pass scan,7,1.432542000000467,1000,9000,full-scan,false
+1000,sparse-wide,static requirement index,8,1.3152499999996508,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,8,1.3553329999995185,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,8,1.3504159999993135,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,8,0.6754579999997077,0,9000,reference,false
+1000,sparse-wide,single-pass scan,8,1.3630420000008598,1000,9000,full-scan,false
+1000,sparse-wide,release index,8,1.3552500000005239,12,9000,release-index,false
+1000,sparse-wide,frozen optimizer,9,1.3762079999996786,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,9,1.3605830000014976,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,9,0.6865000000016153,0,9000,reference,false
+1000,sparse-wide,single-pass scan,9,1.3521249999994325,1000,9000,full-scan,false
+1000,sparse-wide,release index,9,1.3821250000000873,12,9000,release-index,false
+1000,sparse-wide,static requirement index,9,1.3323330000002898,12,9000,requirement-index,false
+1000,sparse-wide,adaptive optimizer,10,1.3479159999988042,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,10,0.6975000000002183,0,9000,reference,false
+1000,sparse-wide,single-pass scan,10,1.3936670000002778,1000,9000,full-scan,false
+1000,sparse-wide,release index,10,1.4038330000003043,12,9000,release-index,false
+1000,sparse-wide,static requirement index,10,1.5877089999994496,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,10,1.2763340000001335,1000,9000,full-scan,false
+1000,sparse-wide,standalone oracle,11,0.6419999999998254,0,9000,reference,false
+1000,sparse-wide,single-pass scan,11,1.3308749999996508,1000,9000,full-scan,false
+1000,sparse-wide,release index,11,1.3425829999996495,12,9000,release-index,false
+1000,sparse-wide,static requirement index,11,1.367833000000246,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,11,1.3571670000001177,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,11,1.364000000001397,12,9000,release-index,true
+1000,sparse-wide,single-pass scan,12,1.395790999999008,1000,9000,full-scan,false
+1000,sparse-wide,release index,12,1.3363339999996242,12,9000,release-index,false
+1000,sparse-wide,static requirement index,12,1.3595420000001468,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,12,1.3933329999999842,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,12,1.4203330000000278,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,12,0.7133750000011787,0,9000,reference,false
+1000,sparse-wide,release index,13,1.4220000000004802,12,9000,release-index,false
+1000,sparse-wide,static requirement index,13,1.425083000000086,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,13,1.3754170000011072,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,13,1.3155000000006112,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,13,0.6745840000003227,0,9000,reference,false
+1000,sparse-wide,single-pass scan,13,1.3801249999996799,1000,9000,full-scan,false
+1000,sparse-wide,static requirement index,14,1.4003329999995913,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,14,1.3916250000002037,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,14,1.4032920000008744,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,14,0.7132080000010319,0,9000,reference,false
+1000,sparse-wide,single-pass scan,14,1.4197499999991123,1000,9000,full-scan,false
+1000,sparse-wide,release index,14,1.2775000000001455,12,9000,release-index,false
+1000,sparse-wide,frozen optimizer,15,1.3234169999996084,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,15,1.3957080000000133,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,15,0.6768749999991996,0,9000,reference,false
+1000,sparse-wide,single-pass scan,15,1.3542499999985012,1000,9000,full-scan,false
+1000,sparse-wide,release index,15,1.3625409999986005,12,9000,release-index,false
+1000,sparse-wide,static requirement index,15,1.3513330000005226,12,9000,requirement-index,false
+1000,sparse-wide,adaptive optimizer,16,1.3482500000009168,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,16,0.6442499999993743,0,9000,reference,false
+1000,sparse-wide,single-pass scan,16,1.3027910000000702,1000,9000,full-scan,false
+1000,sparse-wide,release index,16,1.3322079999998095,12,9000,release-index,false
+1000,sparse-wide,static requirement index,16,1.366541999999754,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,16,1.4122499999994034,1000,9000,full-scan,false
+1000,sparse-wide,standalone oracle,17,0.6840830000001006,0,9000,reference,false
+1000,sparse-wide,single-pass scan,17,1.3641660000012052,1000,9000,full-scan,false
+1000,sparse-wide,release index,17,1.3808750000007421,12,9000,release-index,false
+1000,sparse-wide,static requirement index,17,1.2978330000005371,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,17,1.3178750000006403,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,17,1.3574579999985872,12,9000,release-index,true
+1000,sparse-wide,single-pass scan,18,1.3899590000000899,1000,9000,full-scan,false
+1000,sparse-wide,release index,18,1.4437499999985448,12,9000,release-index,false
+1000,sparse-wide,static requirement index,18,1.2940829999988637,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,18,1.3311249999987922,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,18,1.334499999999025,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,18,0.6710839999996097,0,9000,reference,false
+1000,sparse-wide,release index,19,1.3325839999997697,12,9000,release-index,false
+1000,sparse-wide,static requirement index,19,1.3344579999993584,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,19,1.3360420000008162,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,19,1.3727920000001177,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,19,0.6696670000001177,0,9000,reference,false
+1000,sparse-wide,single-pass scan,19,1.348707999999533,1000,9000,full-scan,false
+1000,sparse-wide,static requirement index,20,1.3977500000000873,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,20,1.4185420000012527,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,20,1.4183330000014394,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,20,0.7194589999999152,0,9000,reference,false
+1000,sparse-wide,single-pass scan,20,1.4207920000008016,1000,9000,full-scan,false
+1000,sparse-wide,release index,20,1.3485000000000582,12,9000,release-index,false
+1000,sparse-wide,frozen optimizer,21,1.2761669999999867,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,21,1.3062919999993028,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,21,0.6719589999993332,0,9000,reference,false
+1000,sparse-wide,single-pass scan,21,1.3484580000003916,1000,9000,full-scan,false
+1000,sparse-wide,release index,21,1.348708000001352,12,9000,release-index,false
+1000,sparse-wide,static requirement index,21,1.3607500000016444,12,9000,requirement-index,false
+1000,sparse-wide,adaptive optimizer,22,1.3577089999998861,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,22,0.7090000000007421,0,9000,reference,false
+1000,sparse-wide,single-pass scan,22,1.3236670000005688,1000,9000,full-scan,false
+1000,sparse-wide,release index,22,1.323167000000467,12,9000,release-index,false
+1000,sparse-wide,static requirement index,22,1.365749999999025,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,22,1.3871669999989535,1000,9000,full-scan,false
+1000,sparse-wide,standalone oracle,23,0.6995000000006257,0,9000,reference,false
+1000,sparse-wide,single-pass scan,23,1.3989579999997659,1000,9000,full-scan,false
+1000,sparse-wide,release index,23,1.3924169999991136,12,9000,release-index,false
+1000,sparse-wide,static requirement index,23,1.4063329999989946,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,23,1.3950829999994312,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,23,1.3905420000010054,12,9000,release-index,true
+1000,sparse-wide,single-pass scan,24,1.394709000000148,1000,9000,full-scan,false
+1000,sparse-wide,release index,24,1.3955000000005384,12,9000,release-index,false
+1000,sparse-wide,static requirement index,24,1.409708999999566,12,9000,requirement-index,false
+1000,sparse-wide,frozen optimizer,24,1.4202079999995476,1000,9000,full-scan,false
+1000,sparse-wide,adaptive optimizer,24,1.4405409999999392,12,9000,release-index,true
+1000,sparse-wide,standalone oracle,24,0.661208000001352,0,9000,reference,false
+10000,sparse,single-pass scan,0,0.2669999999998254,10000,10000,full-scan,false
+10000,sparse,release index,0,0.24012500000026193,12,10000,release-index,false
+10000,sparse,static requirement index,0,0.24241599999913888,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,0,0.27079199999934644,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,0,0.2409170000009908,2,10000,requirement-index,true
+10000,sparse,standalone oracle,0,0.12949999999909778,0,10000,reference,false
+10000,sparse,release index,1,0.2422500000011496,12,10000,release-index,false
+10000,sparse,static requirement index,1,0.24337500000001455,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,1,0.27466700000150013,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,1,0.24745899999834364,2,10000,requirement-index,true
+10000,sparse,standalone oracle,1,0.13241700000071432,0,10000,reference,false
+10000,sparse,single-pass scan,1,0.2775419999998121,10000,10000,full-scan,false
+10000,sparse,static requirement index,2,0.2468750000007276,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,2,0.2891249999993306,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,2,0.24887500000113505,2,10000,requirement-index,true
+10000,sparse,standalone oracle,2,0.13316699999995762,0,10000,reference,false
+10000,sparse,single-pass scan,2,0.27545900000041,10000,10000,full-scan,false
+10000,sparse,release index,2,0.24816699999973935,12,10000,release-index,false
+10000,sparse,frozen optimizer,3,0.27804199999991397,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,3,0.24858399999902758,2,10000,requirement-index,true
+10000,sparse,standalone oracle,3,0.131083000000217,0,10000,reference,false
+10000,sparse,single-pass scan,3,0.27624999999898137,10000,10000,full-scan,false
+10000,sparse,release index,3,0.24970899999971152,12,10000,release-index,false
+10000,sparse,static requirement index,3,0.24341699999968114,2,10000,requirement-index,false
+10000,sparse,adaptive optimizer,4,0.24175000000104774,2,10000,requirement-index,true
+10000,sparse,standalone oracle,4,0.1297500000000582,0,10000,reference,false
+10000,sparse,single-pass scan,4,0.27208299999983865,10000,10000,full-scan,false
+10000,sparse,release index,4,0.24383400000078836,12,10000,release-index,false
+10000,sparse,static requirement index,4,0.24337500000001455,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,4,0.2726669999992737,10000,10000,full-scan,false
+10000,sparse,standalone oracle,5,0.13000000000101863,0,10000,reference,false
+10000,sparse,single-pass scan,5,0.2957079999996495,10000,10000,full-scan,false
+10000,sparse,release index,5,0.24437500000021828,12,10000,release-index,false
+10000,sparse,static requirement index,5,0.23941600000034668,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,5,0.26150000000052387,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,5,0.23337499999979627,2,10000,requirement-index,true
+10000,sparse,single-pass scan,6,0.26016600000002654,10000,10000,full-scan,false
+10000,sparse,release index,6,0.23329200000080164,12,10000,release-index,false
+10000,sparse,static requirement index,6,0.23179199999867706,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,6,0.28116700000100536,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,6,0.23887500000091677,2,10000,requirement-index,true
+10000,sparse,standalone oracle,6,0.12750000000050932,0,10000,reference,false
+10000,sparse,release index,7,0.24191699999937555,12,10000,release-index,false
+10000,sparse,static requirement index,7,0.24233300000014424,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,7,0.2711250000011205,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,7,0.24679199999991397,2,10000,requirement-index,true
+10000,sparse,standalone oracle,7,0.13187500000094587,0,10000,reference,false
+10000,sparse,single-pass scan,7,0.2751250000001164,10000,10000,full-scan,false
+10000,sparse,static requirement index,8,0.24958300000071176,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,8,0.28370800000084273,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,8,0.24725000000034925,2,10000,requirement-index,true
+10000,sparse,standalone oracle,8,0.13175000000046566,0,10000,reference,false
+10000,sparse,single-pass scan,8,0.2762090000014723,10000,10000,full-scan,false
+10000,sparse,release index,8,0.24791599999844038,12,10000,release-index,false
+10000,sparse,frozen optimizer,9,0.2751250000001164,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,9,0.2457910000011907,2,10000,requirement-index,true
+10000,sparse,standalone oracle,9,0.13175000000046566,0,10000,reference,false
+10000,sparse,single-pass scan,9,0.2761659999996482,10000,10000,full-scan,false
+10000,sparse,release index,9,0.24608299999999872,12,10000,release-index,false
+10000,sparse,static requirement index,9,0.24699999999938882,2,10000,requirement-index,false
+10000,sparse,adaptive optimizer,10,0.2462920000016311,2,10000,requirement-index,true
+10000,sparse,standalone oracle,10,0.13175000000046566,0,10000,reference,false
+10000,sparse,single-pass scan,10,0.2759169999990263,10000,10000,full-scan,false
+10000,sparse,release index,10,0.24679200000173296,12,10000,release-index,false
+10000,sparse,static requirement index,10,0.24604200000067067,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,10,0.2757080000010319,10000,10000,full-scan,false
+10000,sparse,standalone oracle,11,0.1319999999996071,0,10000,reference,false
+10000,sparse,single-pass scan,11,0.2750419999993028,10000,10000,full-scan,false
+10000,sparse,release index,11,0.24637500000062573,12,10000,release-index,false
+10000,sparse,static requirement index,11,0.7652079999988928,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,11,0.2757080000010319,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,11,0.23029200000019046,2,10000,requirement-index,true
+10000,sparse,single-pass scan,12,0.26687500000116415,10000,10000,full-scan,false
+10000,sparse,release index,12,0.2290000000011787,12,10000,release-index,false
+10000,sparse,static requirement index,12,0.2302079999990383,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,12,0.25666699999965203,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,12,0.22775000000001455,2,10000,requirement-index,true
+10000,sparse,standalone oracle,12,0.12245900000016263,0,10000,reference,false
+10000,sparse,release index,13,0.2281250000014552,12,10000,release-index,false
+10000,sparse,static requirement index,13,0.23291600000084145,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,13,0.26729100000011385,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,13,0.2314170000008744,2,10000,requirement-index,true
+10000,sparse,standalone oracle,13,0.12258300000030431,0,10000,reference,false
+10000,sparse,single-pass scan,13,0.26304199999867706,10000,10000,full-scan,false
+10000,sparse,static requirement index,14,0.23733399999946414,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,14,0.2664170000007289,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,14,0.23645900000155962,2,10000,requirement-index,true
+10000,sparse,standalone oracle,14,0.12816700000075798,0,10000,reference,false
+10000,sparse,single-pass scan,14,0.2680000000000291,10000,10000,full-scan,false
+10000,sparse,release index,14,0.24570799999855808,12,10000,release-index,false
+10000,sparse,frozen optimizer,15,0.27595800000017334,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,15,0.23966599999948812,2,10000,requirement-index,true
+10000,sparse,standalone oracle,15,0.1277090000003227,0,10000,reference,false
+10000,sparse,single-pass scan,15,0.270249999999578,10000,10000,full-scan,false
+10000,sparse,release index,15,0.24162500000056752,12,10000,release-index,false
+10000,sparse,static requirement index,15,0.24033299999973678,2,10000,requirement-index,false
+10000,sparse,adaptive optimizer,16,0.240458000000217,2,10000,requirement-index,true
+10000,sparse,standalone oracle,16,0.12862500000119326,0,10000,reference,false
+10000,sparse,single-pass scan,16,0.2710000000006403,10000,10000,full-scan,false
+10000,sparse,release index,16,0.24141599999893515,12,10000,release-index,false
+10000,sparse,static requirement index,16,0.24883299999964947,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,16,0.2727500000000873,10000,10000,full-scan,false
+10000,sparse,standalone oracle,17,0.12908300000162853,0,10000,reference,false
+10000,sparse,single-pass scan,17,0.270834000000832,10000,10000,full-scan,false
+10000,sparse,release index,17,0.2405830000006972,12,10000,release-index,false
+10000,sparse,static requirement index,17,0.24116700000013225,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,17,0.2712920000012673,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,17,0.2401670000017475,2,10000,requirement-index,true
+10000,sparse,single-pass scan,18,0.2696670000004815,10000,10000,full-scan,false
+10000,sparse,release index,18,0.2413329999999405,12,10000,release-index,false
+10000,sparse,static requirement index,18,0.24108300000079907,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,18,0.2730830000000424,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,18,0.26512499999989814,2,10000,requirement-index,true
+10000,sparse,standalone oracle,18,0.129917000000205,0,10000,reference,false
+10000,sparse,release index,19,0.24145800000042072,12,10000,release-index,false
+10000,sparse,static requirement index,19,0.23845799999980954,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,19,0.265917000000627,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,19,0.2380830000001879,2,10000,requirement-index,true
+10000,sparse,standalone oracle,19,0.12699999999858846,0,10000,reference,false
+10000,sparse,single-pass scan,19,0.26545900000019174,10000,10000,full-scan,false
+10000,sparse,static requirement index,20,0.23745899999994435,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,20,0.2685830000009446,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,20,0.24487500000032014,2,10000,requirement-index,true
+10000,sparse,standalone oracle,20,0.13004199999886623,0,10000,reference,false
+10000,sparse,single-pass scan,20,0.27775000000110595,10000,10000,full-scan,false
+10000,sparse,release index,20,0.2501250000004802,12,10000,release-index,false
+10000,sparse,frozen optimizer,21,0.27775000000110595,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,21,0.24716600000101607,2,10000,requirement-index,true
+10000,sparse,standalone oracle,21,0.13295900000048277,0,10000,reference,false
+10000,sparse,single-pass scan,21,0.2864579999986745,10000,10000,full-scan,false
+10000,sparse,release index,21,0.2529579999991256,12,10000,release-index,false
+10000,sparse,static requirement index,21,0.2522079999998823,2,10000,requirement-index,false
+10000,sparse,adaptive optimizer,22,0.2526670000006561,2,10000,requirement-index,true
+10000,sparse,standalone oracle,22,0.13520799999969313,0,10000,reference,false
+10000,sparse,single-pass scan,22,0.2831669999995938,10000,10000,full-scan,false
+10000,sparse,release index,22,0.25279199999931734,12,10000,release-index,false
+10000,sparse,static requirement index,22,0.2519160000010743,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,22,0.28358299999854353,10000,10000,full-scan,false
+10000,sparse,standalone oracle,23,0.1354170000013255,0,10000,reference,false
+10000,sparse,single-pass scan,23,0.28233300000101735,10000,10000,full-scan,false
+10000,sparse,release index,23,0.2525000000005093,12,10000,release-index,false
+10000,sparse,static requirement index,23,0.25337500000023283,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,23,0.28191700000024866,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,23,0.2527090000003227,2,10000,requirement-index,true
+10000,sparse,single-pass scan,24,0.28220800000053714,10000,10000,full-scan,false
+10000,sparse,release index,24,0.25262499999917054,12,10000,release-index,false
+10000,sparse,static requirement index,24,0.2557919999999285,2,10000,requirement-index,false
+10000,sparse,frozen optimizer,24,0.2819999999992433,10000,10000,full-scan,false
+10000,sparse,adaptive optimizer,24,0.2525420000001759,2,10000,requirement-index,true
+10000,sparse,standalone oracle,24,0.1354590000009921,0,10000,reference,false
+10000,dense-slice,single-pass scan,0,0.3013749999990978,10000,10000,full-scan,false
+10000,dense-slice,release index,0,0.30279200000040873,9991,10000,release-index,false
+10000,dense-slice,static requirement index,0,0.2562500000003638,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,0,0.3019589999985328,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,0,0.25575000000026193,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,0,0.139458999999988,0,10000,reference,false
+10000,dense-slice,release index,1,0.3018339999998716,9991,10000,release-index,false
+10000,dense-slice,static requirement index,1,0.25483299999905284,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,1,0.301499999999578,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,1,0.2559590000000753,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,1,0.13879199999973935,0,10000,reference,false
+10000,dense-slice,single-pass scan,1,0.30029100000137987,10000,10000,full-scan,false
+10000,dense-slice,static requirement index,2,0.27179199999955017,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,2,0.28549999999995634,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,2,0.23241699999925913,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,2,0.1270409999997355,0,10000,reference,false
+10000,dense-slice,single-pass scan,2,0.2751250000001164,10000,10000,full-scan,false
+10000,dense-slice,release index,2,0.2752089999994496,9991,10000,release-index,false
+10000,dense-slice,frozen optimizer,3,0.2747499999986758,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,3,0.23137499999938882,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,3,0.12858300000152667,0,10000,reference,false
+10000,dense-slice,single-pass scan,3,0.27795899999910034,10000,10000,full-scan,false
+10000,dense-slice,release index,3,0.28262500000164437,9991,10000,release-index,false
+10000,dense-slice,static requirement index,3,0.2383750000008149,2,10000,requirement-index,false
+10000,dense-slice,adaptive optimizer,4,0.24116700000013225,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,4,0.13416599999982282,0,10000,reference,false
+10000,dense-slice,single-pass scan,4,0.2869590000009339,10000,10000,full-scan,false
+10000,dense-slice,release index,4,0.29025000000001455,9991,10000,release-index,false
+10000,dense-slice,static requirement index,4,0.2427079999997659,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,4,0.29295900000033726,10000,10000,full-scan,false
+10000,dense-slice,standalone oracle,5,0.13450000000011642,0,10000,reference,false
+10000,dense-slice,single-pass scan,5,0.29187499999898137,10000,10000,full-scan,false
+10000,dense-slice,release index,5,0.2921249999999418,9991,10000,release-index,false
+10000,dense-slice,static requirement index,5,0.24658300000010058,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,5,0.29129199999988487,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,5,0.24675000000024738,2,10000,requirement-index,true
+10000,dense-slice,single-pass scan,6,0.29216600000108883,10000,10000,full-scan,false
+10000,dense-slice,release index,6,0.29333300000143936,9991,10000,release-index,false
+10000,dense-slice,static requirement index,6,0.24645799999962037,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,6,0.29266699999971024,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,6,0.24762500000178989,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,6,0.13479200000074343,0,10000,reference,false
+10000,dense-slice,release index,7,0.29249999999956344,9991,10000,release-index,false
+10000,dense-slice,static requirement index,7,0.24691700000039418,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,7,0.2927079999990383,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,7,0.24633299999914016,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,7,0.1343749999996362,0,10000,reference,false
+10000,dense-slice,single-pass scan,7,0.29545900000084657,10000,10000,full-scan,false
+10000,dense-slice,static requirement index,8,0.2555419999989681,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,8,0.3005830000001879,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,8,0.25666699999965203,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,8,0.13766600000053586,0,10000,reference,false
+10000,dense-slice,single-pass scan,8,0.3314169999994192,10000,10000,full-scan,false
+10000,dense-slice,release index,8,0.3211250000003929,9991,10000,release-index,false
+10000,dense-slice,frozen optimizer,9,0.29412500000034925,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,9,0.24466599999868777,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,9,0.13249999999970896,0,10000,reference,false
+10000,dense-slice,single-pass scan,9,0.28858299999956216,10000,10000,full-scan,false
+10000,dense-slice,release index,9,0.2874579999988782,9991,10000,release-index,false
+10000,dense-slice,static requirement index,9,0.24429199999940465,2,10000,requirement-index,false
+10000,dense-slice,adaptive optimizer,10,0.24504199999864795,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,10,0.13358399999924586,0,10000,reference,false
+10000,dense-slice,single-pass scan,10,0.28704099999959,10000,10000,full-scan,false
+10000,dense-slice,release index,10,0.2928749999991851,9991,10000,release-index,false
+10000,dense-slice,static requirement index,10,0.25170799999978044,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,10,0.29737500000010186,10000,10000,full-scan,false
+10000,dense-slice,standalone oracle,11,0.1367499999996653,0,10000,reference,false
+10000,dense-slice,single-pass scan,11,0.30083400000148686,10000,10000,full-scan,false
+10000,dense-slice,release index,11,0.2999579999996058,9991,10000,release-index,false
+10000,dense-slice,static requirement index,11,0.25358300000152667,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,11,0.30275000000074215,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,11,0.2564590000001772,2,10000,requirement-index,true
+10000,dense-slice,single-pass scan,12,0.3009590000001481,10000,10000,full-scan,false
+10000,dense-slice,release index,12,0.3049159999991389,9991,10000,release-index,false
+10000,dense-slice,static requirement index,12,0.259250000000975,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,12,0.3152090000003227,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,12,0.26658299999871815,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,12,0.14458299999932933,0,10000,reference,false
+10000,dense-slice,release index,13,0.31300000000010186,9991,10000,release-index,false
+10000,dense-slice,static requirement index,13,0.2662500000005821,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,13,0.31454200000007404,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,13,0.2587499999990541,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,13,0.14087499999914144,0,10000,reference,false
+10000,dense-slice,single-pass scan,13,0.3045000000001892,10000,10000,full-scan,false
+10000,dense-slice,static requirement index,14,0.26037499999983993,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,14,0.30616700000064156,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,14,0.25945800000044983,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,14,0.14162500000020373,0,10000,reference,false
+10000,dense-slice,single-pass scan,14,0.30570799999986775,10000,10000,full-scan,false
+10000,dense-slice,release index,14,0.3130830000009155,9991,10000,release-index,false
+10000,dense-slice,frozen optimizer,15,0.3333330000004935,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,15,0.2504580000004353,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,15,0.13237500000104774,0,10000,reference,false
+10000,dense-slice,single-pass scan,15,0.28845799999908195,10000,10000,full-scan,false
+10000,dense-slice,release index,15,0.28624999999919964,9991,10000,release-index,false
+10000,dense-slice,static requirement index,15,0.24291599999924074,2,10000,requirement-index,false
+10000,dense-slice,adaptive optimizer,16,0.253458999999566,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,16,0.1389579999995476,0,10000,reference,false
+10000,dense-slice,single-pass scan,16,0.2964160000010452,10000,10000,full-scan,false
+10000,dense-slice,release index,16,0.302084000000832,9991,10000,release-index,false
+10000,dense-slice,static requirement index,16,0.25808299999880546,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,16,0.3045830000010028,10000,10000,full-scan,false
+10000,dense-slice,standalone oracle,17,0.1402090000010503,0,10000,reference,false
+10000,dense-slice,single-pass scan,17,0.3038330000017595,10000,10000,full-scan,false
+10000,dense-slice,release index,17,0.30349999999998545,9991,10000,release-index,false
+10000,dense-slice,static requirement index,17,0.25895800000034797,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,17,0.30379200000061246,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,17,0.2582910000000993,2,10000,requirement-index,true
+10000,dense-slice,single-pass scan,18,0.30366699999831326,10000,10000,full-scan,false
+10000,dense-slice,release index,18,0.3033340000001772,9991,10000,release-index,false
+10000,dense-slice,static requirement index,18,0.2582079999992857,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,18,0.3046250000006694,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,18,0.2592919999988226,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,18,0.1404579999998532,0,10000,reference,false
+10000,dense-slice,release index,19,0.3041659999998956,9991,10000,release-index,false
+10000,dense-slice,static requirement index,19,0.25804100000095787,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,19,0.3048340000004828,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,19,0.25825000000077125,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,19,0.14066700000148558,0,10000,reference,false
+10000,dense-slice,single-pass scan,19,0.3045410000013362,10000,10000,full-scan,false
+10000,dense-slice,static requirement index,20,0.2601250000006985,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,20,0.30470900000000256,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,20,0.25812500000029104,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,20,0.14012499999989814,0,10000,reference,false
+10000,dense-slice,single-pass scan,20,0.3047920000008162,10000,10000,full-scan,false
+10000,dense-slice,release index,20,0.30812500000138243,9991,10000,release-index,false
+10000,dense-slice,frozen optimizer,21,0.30629099999896425,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,21,0.2583749999994325,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,21,0.1404999999995198,0,10000,reference,false
+10000,dense-slice,single-pass scan,21,0.3247909999990952,10000,10000,full-scan,false
+10000,dense-slice,release index,21,0.29216600000108883,9991,10000,release-index,false
+10000,dense-slice,static requirement index,21,0.23812499999985448,2,10000,requirement-index,false
+10000,dense-slice,adaptive optimizer,22,0.2382500000003347,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,22,0.12970800000039162,0,10000,reference,false
+10000,dense-slice,single-pass scan,22,0.28016699999898265,10000,10000,full-scan,false
+10000,dense-slice,release index,22,0.2787499999994907,9991,10000,release-index,false
+10000,dense-slice,static requirement index,22,0.2367500000000291,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,22,0.2790420000001177,10000,10000,full-scan,false
+10000,dense-slice,standalone oracle,23,0.12849999999889405,0,10000,reference,false
+10000,dense-slice,single-pass scan,23,0.28654199999982666,10000,10000,full-scan,false
+10000,dense-slice,release index,23,0.28858299999956216,9991,10000,release-index,false
+10000,dense-slice,static requirement index,23,0.2429999999985739,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,23,0.28874999999970896,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,23,0.24545800000123563,2,10000,requirement-index,true
+10000,dense-slice,single-pass scan,24,0.29079100000126346,10000,10000,full-scan,false
+10000,dense-slice,release index,24,0.2984579999993002,9991,10000,release-index,false
+10000,dense-slice,static requirement index,24,0.24966700000004494,2,10000,requirement-index,false
+10000,dense-slice,frozen optimizer,24,0.2962920000009035,10000,10000,full-scan,false
+10000,dense-slice,adaptive optimizer,24,0.25112500000068394,2,10000,requirement-index,true
+10000,dense-slice,standalone oracle,24,0.1362909999988915,0,10000,reference,false
+10000,sparse-wide,single-pass scan,0,1.5643749999999272,10000,90000,full-scan,false
+10000,sparse-wide,release index,0,1.5366250000006403,12,90000,release-index,false
+10000,sparse-wide,static requirement index,0,1.5666670000009617,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,0,1.511583999999857,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,0,1.5077500000006694,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,0,0.8480409999992844,0,90000,reference,false
+10000,sparse-wide,release index,1,1.5565000000005966,12,90000,release-index,false
+10000,sparse-wide,static requirement index,1,1.6054160000003321,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,1,1.6088749999998981,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,1,1.6153340000000753,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,1,0.7823339999995369,0,90000,reference,false
+10000,sparse-wide,single-pass scan,1,1.4680000000007567,10000,90000,full-scan,false
+10000,sparse-wide,static requirement index,2,1.4958749999987049,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,2,1.5307499999998981,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,2,1.503208000000086,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,2,0.827832999999373,0,90000,reference,false
+10000,sparse-wide,single-pass scan,2,1.5324170000003505,10000,90000,full-scan,false
+10000,sparse-wide,release index,2,1.4743749999997817,12,90000,release-index,false
+10000,sparse-wide,frozen optimizer,3,1.4764590000013413,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,3,1.442124999999578,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,3,0.8134160000008706,0,90000,reference,false
+10000,sparse-wide,single-pass scan,3,1.5166669999998703,10000,90000,full-scan,false
+10000,sparse-wide,release index,3,1.4820830000007845,12,90000,release-index,false
+10000,sparse-wide,static requirement index,3,1.491874999999709,12,90000,requirement-index,false
+10000,sparse-wide,adaptive optimizer,4,1.5467499999995198,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,4,0.8116669999999431,0,90000,reference,false
+10000,sparse-wide,single-pass scan,4,1.5661249999993743,10000,90000,full-scan,false
+10000,sparse-wide,release index,4,1.5452079999995476,12,90000,release-index,false
+10000,sparse-wide,static requirement index,4,1.533499999999549,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,4,1.561874999999418,10000,90000,full-scan,false
+10000,sparse-wide,standalone oracle,5,0.8417499999995925,0,90000,reference,false
+10000,sparse-wide,single-pass scan,5,1.5971249999984138,10000,90000,full-scan,false
+10000,sparse-wide,release index,5,1.4749169999995502,12,90000,release-index,false
+10000,sparse-wide,static requirement index,5,1.7054579999985435,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,5,1.5669999999990978,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,5,1.555833000000348,12,90000,release-index,true
+10000,sparse-wide,single-pass scan,6,1.581916999999521,10000,90000,full-scan,false
+10000,sparse-wide,release index,6,1.5545000000001892,12,90000,release-index,false
+10000,sparse-wide,static requirement index,6,1.5547499999993306,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,6,1.6013339999990421,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,6,1.4202080000013666,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,6,0.7866249999988213,0,90000,reference,false
+10000,sparse-wide,release index,7,1.492167000000336,12,90000,release-index,false
+10000,sparse-wide,static requirement index,7,1.5192080000015267,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,7,1.5290420000001177,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,7,1.5023330000003625,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,7,0.8308340000003227,0,90000,reference,false
+10000,sparse-wide,single-pass scan,7,1.5218750000003638,10000,90000,full-scan,false
+10000,sparse-wide,static requirement index,8,1.4131250000009459,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,8,1.4561250000006112,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,8,1.4750420000000304,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,8,0.8188329999993584,0,90000,reference,false
+10000,sparse-wide,single-pass scan,8,1.509874999999738,10000,90000,full-scan,false
+10000,sparse-wide,release index,8,1.4817499999990105,12,90000,release-index,false
+10000,sparse-wide,frozen optimizer,9,1.5933750000003783,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,9,1.580374999999549,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,9,0.8102909999997792,0,90000,reference,false
+10000,sparse-wide,single-pass scan,9,1.5509999999994761,10000,90000,full-scan,false
+10000,sparse-wide,release index,9,1.5550830000011047,12,90000,release-index,false
+10000,sparse-wide,static requirement index,9,1.558791999999812,12,90000,requirement-index,false
+10000,sparse-wide,adaptive optimizer,10,1.5624580000003334,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,10,0.8770000000004075,0,90000,reference,false
+10000,sparse-wide,single-pass scan,10,1.4865410000002157,10000,90000,full-scan,false
+10000,sparse-wide,release index,10,1.459208000000217,12,90000,release-index,false
+10000,sparse-wide,static requirement index,10,1.5267910000002303,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,10,1.5595420000008744,10000,90000,full-scan,false
+10000,sparse-wide,standalone oracle,11,0.8429589999996097,0,90000,reference,false
+10000,sparse-wide,single-pass scan,11,1.5594579999997222,10000,90000,full-scan,false
+10000,sparse-wide,release index,11,1.5666249999994761,12,90000,release-index,false
+10000,sparse-wide,static requirement index,11,1.577499999999418,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,11,1.642667000000074,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,11,1.6096250000009604,12,90000,release-index,true
+10000,sparse-wide,single-pass scan,12,1.5679999999993015,10000,90000,full-scan,false
+10000,sparse-wide,release index,12,1.517667000000074,12,90000,release-index,false
+10000,sparse-wide,static requirement index,12,1.4962910000012926,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,12,1.53216699999939,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,12,1.5080419999994774,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,12,0.8508330000004207,0,90000,reference,false
+10000,sparse-wide,release index,13,1.6709169999994629,12,90000,release-index,false
+10000,sparse-wide,static requirement index,13,1.499667000000045,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,13,1.5788329999995767,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,13,1.5553340000005846,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,13,0.8544999999994616,0,90000,reference,false
+10000,sparse-wide,single-pass scan,13,1.5826670000005834,10000,90000,full-scan,false
+10000,sparse-wide,static requirement index,14,1.5764999999992142,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,14,1.4522499999984575,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,14,1.4082090000010794,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,14,0.7992919999996957,0,90000,reference,false
+10000,sparse-wide,single-pass scan,14,1.5061669999995502,10000,90000,full-scan,false
+10000,sparse-wide,release index,14,1.4799579999998969,12,90000,release-index,false
+10000,sparse-wide,frozen optimizer,15,1.5048330000008718,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,15,1.478332999999111,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,15,0.8630420000008598,0,90000,reference,false
+10000,sparse-wide,single-pass scan,15,1.5068329999994603,10000,90000,full-scan,false
+10000,sparse-wide,release index,15,1.5242919999982405,12,90000,release-index,false
+10000,sparse-wide,static requirement index,15,1.5559169999996811,12,90000,requirement-index,false
+10000,sparse-wide,adaptive optimizer,16,1.5549580000006245,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,16,0.8566250000003492,0,90000,reference,false
+10000,sparse-wide,single-pass scan,16,1.5816669999985606,10000,90000,full-scan,false
+10000,sparse-wide,release index,16,1.5390409999999974,12,90000,release-index,false
+10000,sparse-wide,static requirement index,16,1.4457080000011047,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,16,1.5172080000011192,10000,90000,full-scan,false
+10000,sparse-wide,standalone oracle,17,0.8340000000007421,0,90000,reference,false
+10000,sparse-wide,single-pass scan,17,1.560124999999971,10000,90000,full-scan,false
+10000,sparse-wide,release index,17,1.5362920000006852,12,90000,release-index,false
+10000,sparse-wide,static requirement index,17,1.534791000000041,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,17,1.5409159999999247,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,17,1.4191250000003492,12,90000,release-index,true
+10000,sparse-wide,single-pass scan,18,1.486750000000029,10000,90000,full-scan,false
+10000,sparse-wide,release index,18,1.5383750000000873,12,90000,release-index,false
+10000,sparse-wide,static requirement index,18,1.5149169999986043,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,18,1.5308750000003783,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,18,1.501125000000684,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,18,0.823458999999275,0,90000,reference,false
+10000,sparse-wide,release index,19,1.405958000001192,12,90000,release-index,false
+10000,sparse-wide,static requirement index,19,1.4862090000005992,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,19,1.5045829999999114,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,19,1.4804169999988517,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,19,0.8159580000010465,0,90000,reference,false
+10000,sparse-wide,single-pass scan,19,1.5216249999994034,10000,90000,full-scan,false
+10000,sparse-wide,static requirement index,20,1.537625000000844,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,20,1.4999160000006668,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,20,1.6543340000007447,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,20,0.8405000000002474,0,90000,reference,false
+10000,sparse-wide,single-pass scan,20,1.5947919999998703,10000,90000,full-scan,false
+10000,sparse-wide,release index,20,1.5531250000003638,12,90000,release-index,false
+10000,sparse-wide,frozen optimizer,21,1.5804580000003625,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,21,1.5724580000005517,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,21,0.855915999998615,0,90000,reference,false
+10000,sparse-wide,single-pass scan,21,1.6104159999995318,10000,90000,full-scan,false
+10000,sparse-wide,release index,21,1.4571670000004815,12,90000,release-index,false
+10000,sparse-wide,static requirement index,21,1.4677089999986492,12,90000,requirement-index,false
+10000,sparse-wide,adaptive optimizer,22,1.5192079999997077,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,22,0.8497499999994034,0,90000,reference,false
+10000,sparse-wide,single-pass scan,22,1.5672910000012052,10000,90000,full-scan,false
+10000,sparse-wide,release index,22,1.5385409999998956,12,90000,release-index,false
+10000,sparse-wide,static requirement index,22,1.5477500000015425,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,22,1.5821670000004815,10000,90000,full-scan,false
+10000,sparse-wide,standalone oracle,23,0.8427499999997963,0,90000,reference,false
+10000,sparse-wide,single-pass scan,23,1.5640829999993002,10000,90000,full-scan,false
+10000,sparse-wide,release index,23,1.5279169999994338,12,90000,release-index,false
+10000,sparse-wide,static requirement index,23,1.5364169999993464,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,23,1.5580829999998969,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,23,1.6040419999990263,12,90000,release-index,true
+10000,sparse-wide,single-pass scan,24,1.5735829999994166,10000,90000,full-scan,false
+10000,sparse-wide,release index,24,1.4470839999994496,12,90000,release-index,false
+10000,sparse-wide,static requirement index,24,1.482625000000553,12,90000,requirement-index,false
+10000,sparse-wide,frozen optimizer,24,1.5241249999999127,10000,90000,full-scan,false
+10000,sparse-wide,adaptive optimizer,24,1.5060410000005504,12,90000,release-index,true
+10000,sparse-wide,standalone oracle,24,0.8299580000002607,0,90000,reference,false
+100000,sparse,single-pass scan,0,0.7098330000007991,100000,100000,full-scan,false
+100000,sparse,release index,0,0.4347090000010212,12,100000,release-index,false
+100000,sparse,static requirement index,0,0.43654199999946286,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,0,0.7339579999988928,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,0,0.43262500000128057,2,100000,requirement-index,true
+100000,sparse,standalone oracle,0,0.31970800000090094,0,100000,reference,false
+100000,sparse,release index,1,0.43658400000094844,12,100000,release-index,false
+100000,sparse,static requirement index,1,0.43520899999930407,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,1,0.7085829999996349,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,1,0.47450000000026193,2,100000,requirement-index,true
+100000,sparse,standalone oracle,1,0.30454199999985576,0,100000,reference,false
+100000,sparse,single-pass scan,1,0.6784169999991718,100000,100000,full-scan,false
+100000,sparse,static requirement index,2,0.41420800000014424,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,2,0.6771669999998267,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,2,0.41166599999996834,2,100000,requirement-index,true
+100000,sparse,standalone oracle,2,0.31358300000101735,0,100000,reference,false
+100000,sparse,single-pass scan,2,0.6885419999998703,100000,100000,full-scan,false
+100000,sparse,release index,2,0.42354100000011385,12,100000,release-index,false
+100000,sparse,frozen optimizer,3,0.6995000000006257,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,3,0.4254160000000411,2,100000,requirement-index,true
+100000,sparse,standalone oracle,3,0.3135000000002037,0,100000,reference,false
+100000,sparse,single-pass scan,3,0.7032500000004802,100000,100000,full-scan,false
+100000,sparse,release index,3,0.42654100000072503,12,100000,release-index,false
+100000,sparse,static requirement index,3,0.4257500000003347,2,100000,requirement-index,false
+100000,sparse,adaptive optimizer,4,0.4248330000009446,2,100000,requirement-index,true
+100000,sparse,standalone oracle,4,0.31466700000055425,0,100000,reference,false
+100000,sparse,single-pass scan,4,0.6992500000014843,100000,100000,full-scan,false
+100000,sparse,release index,4,0.42241699999976845,12,100000,release-index,false
+100000,sparse,static requirement index,4,0.423584000000119,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,4,0.7507910000003903,100000,100000,full-scan,false
+100000,sparse,standalone oracle,5,0.30262500000026193,0,100000,reference,false
+100000,sparse,single-pass scan,5,0.6802499999994325,100000,100000,full-scan,false
+100000,sparse,release index,5,0.4185409999990952,12,100000,release-index,false
+100000,sparse,static requirement index,5,0.41729099999975006,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,5,0.6784160000006523,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,5,0.42283299999871815,2,100000,requirement-index,true
+100000,sparse,single-pass scan,6,0.694999999999709,100000,100000,full-scan,false
+100000,sparse,release index,6,0.42774999999892316,12,100000,release-index,false
+100000,sparse,static requirement index,6,0.42929199999889534,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,6,0.7095420000005106,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,6,0.4335000000010041,2,100000,requirement-index,true
+100000,sparse,standalone oracle,6,0.3161659999987023,0,100000,reference,false
+100000,sparse,release index,7,0.43341699999837147,12,100000,release-index,false
+100000,sparse,static requirement index,7,0.4324589999996533,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,7,0.7056659999998374,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,7,0.43191699999988487,2,100000,requirement-index,true
+100000,sparse,standalone oracle,7,0.32029099999999744,0,100000,reference,false
+100000,sparse,single-pass scan,7,0.7102909999994154,100000,100000,full-scan,false
+100000,sparse,static requirement index,8,0.43312499999956344,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,8,0.7462910000012926,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,8,0.43995799999902374,2,100000,requirement-index,true
+100000,sparse,standalone oracle,8,0.3062500000014552,0,100000,reference,false
+100000,sparse,single-pass scan,8,0.6937910000015108,100000,100000,full-scan,false
+100000,sparse,release index,8,0.4406250000010914,12,100000,release-index,false
+100000,sparse,frozen optimizer,9,0.6992919999993319,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,9,0.4302090000001044,2,100000,requirement-index,true
+100000,sparse,standalone oracle,9,0.3187499999985448,0,100000,reference,false
+100000,sparse,single-pass scan,9,0.7181249999994179,100000,100000,full-scan,false
+100000,sparse,release index,9,0.4394159999992553,12,100000,release-index,false
+100000,sparse,static requirement index,9,0.4431249999997817,2,100000,requirement-index,false
+100000,sparse,adaptive optimizer,10,0.4482499999994616,2,100000,requirement-index,true
+100000,sparse,standalone oracle,10,0.3239580000008573,0,100000,reference,false
+100000,sparse,single-pass scan,10,0.7200410000004922,100000,100000,full-scan,false
+100000,sparse,release index,10,0.4436249999998836,12,100000,release-index,false
+100000,sparse,static requirement index,10,0.44162499999947613,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,10,0.7198750000006839,100000,100000,full-scan,false
+100000,sparse,standalone oracle,11,0.3203749999993306,0,100000,reference,false
+100000,sparse,single-pass scan,11,0.7208329999994021,100000,100000,full-scan,false
+100000,sparse,release index,11,0.4659160000010161,12,100000,release-index,false
+100000,sparse,static requirement index,11,0.4242919999996957,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,11,0.6738329999989219,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,11,0.40304099999957543,2,100000,requirement-index,true
+100000,sparse,single-pass scan,12,0.6610420000015438,100000,100000,full-scan,false
+100000,sparse,release index,12,0.4101250000003347,12,100000,release-index,false
+100000,sparse,static requirement index,12,0.41820800000095915,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,12,0.6840830000001006,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,12,0.42229199999928824,2,100000,requirement-index,true
+100000,sparse,standalone oracle,12,0.3050419999999576,0,100000,reference,false
+100000,sparse,release index,13,0.4225830000013957,12,100000,release-index,false
+100000,sparse,static requirement index,13,0.421582999999373,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,13,0.6977920000008453,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,13,0.42162500000085856,2,100000,requirement-index,true
+100000,sparse,standalone oracle,13,0.3089159999999538,0,100000,reference,false
+100000,sparse,single-pass scan,13,0.7009159999997792,100000,100000,full-scan,false
+100000,sparse,static requirement index,14,0.43133300000044983,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,14,0.7031670000014856,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,14,0.4239579999994021,2,100000,requirement-index,true
+100000,sparse,standalone oracle,14,0.3132500000010623,0,100000,reference,false
+100000,sparse,single-pass scan,14,0.7307500000006257,100000,100000,full-scan,false
+100000,sparse,release index,14,0.42000000000007276,12,100000,release-index,false
+100000,sparse,frozen optimizer,15,0.664082999999664,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,15,0.40404099999977916,2,100000,requirement-index,true
+100000,sparse,standalone oracle,15,0.29508399999940593,0,100000,reference,false
+100000,sparse,single-pass scan,15,0.6684169999989535,100000,100000,full-scan,false
+100000,sparse,release index,15,0.41225000000122236,12,100000,release-index,false
+100000,sparse,static requirement index,15,0.4162499999983993,2,100000,requirement-index,false
+100000,sparse,adaptive optimizer,16,0.4170830000002752,2,100000,requirement-index,true
+100000,sparse,standalone oracle,16,0.317124999999578,0,100000,reference,false
+100000,sparse,single-pass scan,16,0.6927909999994881,100000,100000,full-scan,false
+100000,sparse,release index,16,0.4219580000008136,12,100000,release-index,false
+100000,sparse,static requirement index,16,0.42299999999886495,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,16,0.7022500000002765,100000,100000,full-scan,false
+100000,sparse,standalone oracle,17,0.312208000001192,0,100000,reference,false
+100000,sparse,single-pass scan,17,0.7066660000000411,100000,100000,full-scan,false
+100000,sparse,release index,17,0.42654200000106357,12,100000,release-index,false
+100000,sparse,static requirement index,17,0.4264579999999114,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,17,0.7034999999996217,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,17,0.42566699999952107,2,100000,requirement-index,true
+100000,sparse,single-pass scan,18,0.7307920000002923,100000,100000,full-scan,false
+100000,sparse,release index,18,0.41150000000016007,12,100000,release-index,false
+100000,sparse,static requirement index,18,0.4031249999989086,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,18,0.6572919999998703,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,18,0.39754199999879347,2,100000,requirement-index,true
+100000,sparse,standalone oracle,18,0.2947089999997843,0,100000,reference,false
+100000,sparse,release index,19,0.4129579999989801,12,100000,release-index,false
+100000,sparse,static requirement index,19,0.4114160000008269,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,19,0.684291999999914,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,19,0.42058299999916926,2,100000,requirement-index,true
+100000,sparse,standalone oracle,19,0.30841700000019046,0,100000,reference,false
+100000,sparse,single-pass scan,19,0.6945420000010927,100000,100000,full-scan,false
+100000,sparse,static requirement index,20,0.41795900000033726,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,20,0.6932080000005953,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,20,0.4185830000005808,2,100000,requirement-index,true
+100000,sparse,standalone oracle,20,0.3071669999990263,0,100000,reference,false
+100000,sparse,single-pass scan,20,0.6929579999996349,100000,100000,full-scan,false
+100000,sparse,release index,20,0.4179579999999987,12,100000,release-index,false
+100000,sparse,frozen optimizer,21,0.7032909999998083,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,21,0.4199159999989206,2,100000,requirement-index,true
+100000,sparse,standalone oracle,21,0.30766700000094716,0,100000,reference,false
+100000,sparse,single-pass scan,21,0.7291249999998399,100000,100000,full-scan,false
+100000,sparse,release index,21,0.4101250000003347,12,100000,release-index,false
+100000,sparse,static requirement index,21,0.4057920000013837,2,100000,requirement-index,false
+100000,sparse,adaptive optimizer,22,0.4062080000003334,2,100000,requirement-index,true
+100000,sparse,standalone oracle,22,0.2967079999998532,0,100000,reference,false
+100000,sparse,single-pass scan,22,0.6666249999998399,100000,100000,full-scan,false
+100000,sparse,release index,22,0.4159170000002632,12,100000,release-index,false
+100000,sparse,static requirement index,22,0.4155829999999696,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,22,0.6872499999990396,100000,100000,full-scan,false
+100000,sparse,standalone oracle,23,0.3080000000009022,0,100000,reference,false
+100000,sparse,single-pass scan,23,0.7037500000005821,100000,100000,full-scan,false
+100000,sparse,release index,23,0.4368330000015703,12,100000,release-index,false
+100000,sparse,static requirement index,23,0.42941700000119454,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,23,0.7150829999991402,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,23,0.42937499999970896,2,100000,requirement-index,true
+100000,sparse,single-pass scan,24,0.7025840000005701,100000,100000,full-scan,false
+100000,sparse,release index,24,0.4270830000004935,12,100000,release-index,false
+100000,sparse,static requirement index,24,0.4334580000013375,2,100000,requirement-index,false
+100000,sparse,frozen optimizer,24,0.7022499999984575,100000,100000,full-scan,false
+100000,sparse,adaptive optimizer,24,0.4279999999998836,2,100000,requirement-index,true
+100000,sparse,standalone oracle,24,0.34516700000131095,0,100000,reference,false
+100000,dense-slice,single-pass scan,0,1.1021250000012515,100000,100000,full-scan,false
+100000,dense-slice,release index,0,1.0087080000012065,99991,100000,release-index,false
+100000,dense-slice,static requirement index,0,0.5157920000001468,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,0,1.052583999999115,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,0,0.6456249999991996,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,0,0.48804200000085984,0,100000,reference,false
+100000,dense-slice,release index,1,1.0567919999994047,99991,100000,release-index,false
+100000,dense-slice,static requirement index,1,0.5233749999988504,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,1,0.9755409999997937,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,1,0.513874999998734,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,1,0.3961250000011205,0,100000,reference,false
+100000,dense-slice,single-pass scan,1,0.9719999999997526,100000,100000,full-scan,false
+100000,dense-slice,static requirement index,2,0.5104169999995065,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,2,0.9666660000002594,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,2,0.5118330000004789,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,2,0.39112500000010186,0,100000,reference,false
+100000,dense-slice,single-pass scan,2,1.0030829999996058,100000,100000,full-scan,false
+100000,dense-slice,release index,2,0.9880830000001879,99991,100000,release-index,false
+100000,dense-slice,frozen optimizer,3,1.1115000000008877,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,3,0.5312919999996666,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,3,0.39724999999998545,0,100000,reference,false
+100000,dense-slice,single-pass scan,3,1.1169580000005226,100000,100000,full-scan,false
+100000,dense-slice,release index,3,1.097583000000668,99991,100000,release-index,false
+100000,dense-slice,static requirement index,3,0.5153749999990396,2,100000,requirement-index,false
+100000,dense-slice,adaptive optimizer,4,0.5128750000003492,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,4,0.39100000000144064,0,100000,reference,false
+100000,dense-slice,single-pass scan,4,1.0961669999996957,100000,100000,full-scan,false
+100000,dense-slice,release index,4,0.9766670000008162,99991,100000,release-index,false
+100000,dense-slice,static requirement index,4,0.5187499999992724,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,4,0.975124999999025,100000,100000,full-scan,false
+100000,dense-slice,standalone oracle,5,0.39941600000020117,0,100000,reference,false
+100000,dense-slice,single-pass scan,5,0.9740000000001601,100000,100000,full-scan,false
+100000,dense-slice,release index,5,0.9950840000001335,99991,100000,release-index,false
+100000,dense-slice,static requirement index,5,0.5133339999993041,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,5,0.9640830000007554,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,5,0.5113750000000437,2,100000,requirement-index,true
+100000,dense-slice,single-pass scan,6,0.963540999999168,100000,100000,full-scan,false
+100000,dense-slice,release index,6,0.9688750000004802,99991,100000,release-index,false
+100000,dense-slice,static requirement index,6,0.5069999999996071,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,6,0.9632920000003651,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,6,0.5098330000000715,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,6,0.3873750000002474,0,100000,reference,false
+100000,dense-slice,release index,7,0.9665839999997843,99991,100000,release-index,false
+100000,dense-slice,static requirement index,7,0.5091250000004948,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,7,1.0302090000004682,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,7,0.6305840000004537,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,7,0.46554099999957543,0,100000,reference,false
+100000,dense-slice,single-pass scan,7,1.146708000000217,100000,100000,full-scan,false
+100000,dense-slice,static requirement index,8,0.5211659999986296,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,8,1.083667000000787,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,8,0.5331669999995938,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,8,0.39645799999925657,0,100000,reference,false
+100000,dense-slice,single-pass scan,8,1.0750829999997222,100000,100000,full-scan,false
+100000,dense-slice,release index,8,1.1710839999996097,99991,100000,release-index,false
+100000,dense-slice,frozen optimizer,9,1.085125000001426,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,9,0.517041999999492,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,9,0.39275000000088767,0,100000,reference,false
+100000,dense-slice,single-pass scan,9,1.0831670000006852,100000,100000,full-scan,false
+100000,dense-slice,release index,9,0.9805420000011509,99991,100000,release-index,false
+100000,dense-slice,static requirement index,9,0.5159579999999551,2,100000,requirement-index,false
+100000,dense-slice,adaptive optimizer,10,0.512457999999242,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,10,0.39095799999995506,0,100000,reference,false
+100000,dense-slice,single-pass scan,10,0.9870420000006561,100000,100000,full-scan,false
+100000,dense-slice,release index,10,1.0889160000006086,99991,100000,release-index,false
+100000,dense-slice,static requirement index,10,0.5172920000004524,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,10,1.076042000000598,100000,100000,full-scan,false
+100000,dense-slice,standalone oracle,11,0.39520900000024994,0,100000,reference,false
+100000,dense-slice,single-pass scan,11,1.0852910000012344,100000,100000,full-scan,false
+100000,dense-slice,release index,11,1.0796669999999722,99991,100000,release-index,false
+100000,dense-slice,static requirement index,11,0.5206660000003467,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,11,1.0858750000006694,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,11,0.5172089999996388,2,100000,requirement-index,true
+100000,dense-slice,single-pass scan,12,1.0735420000000886,100000,100000,full-scan,false
+100000,dense-slice,release index,12,1.0805409999993572,99991,100000,release-index,false
+100000,dense-slice,static requirement index,12,0.5145419999989826,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,12,1.0778750000008586,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,12,0.5161250000001019,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,12,0.4023329999999987,0,100000,reference,false
+100000,dense-slice,release index,13,0.9841660000001866,99991,100000,release-index,false
+100000,dense-slice,static requirement index,13,0.5159579999999551,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,13,0.9788329999992129,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,13,0.5159999999996217,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,13,0.3915419999993901,0,100000,reference,false
+100000,dense-slice,single-pass scan,13,1.1171249999988504,100000,100000,full-scan,false
+100000,dense-slice,static requirement index,14,0.6239999999997963,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,14,1.1770419999993464,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,14,0.5413750000006985,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,14,0.40641599999980826,0,100000,reference,false
+100000,dense-slice,single-pass scan,14,1.0939579999994749,100000,100000,full-scan,false
+100000,dense-slice,release index,14,1.0864999999994325,99991,100000,release-index,false
+100000,dense-slice,frozen optimizer,15,0.9893329999995331,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,15,0.5217499999998836,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,15,0.39487499999995634,0,100000,reference,false
+100000,dense-slice,single-pass scan,15,0.984082999999373,100000,100000,full-scan,false
+100000,dense-slice,release index,15,0.9830409999995027,99991,100000,release-index,false
+100000,dense-slice,static requirement index,15,0.5225829999999405,2,100000,requirement-index,false
+100000,dense-slice,adaptive optimizer,16,0.5164170000007289,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,16,0.39904199999909906,0,100000,reference,false
+100000,dense-slice,single-pass scan,16,0.9769169999999576,100000,100000,full-scan,false
+100000,dense-slice,release index,16,0.9798750000009022,99991,100000,release-index,false
+100000,dense-slice,static requirement index,16,0.5192499999993743,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,16,0.9713339999998425,100000,100000,full-scan,false
+100000,dense-slice,standalone oracle,17,0.4076249999998254,0,100000,reference,false
+100000,dense-slice,single-pass scan,17,0.9781670000011218,100000,100000,full-scan,false
+100000,dense-slice,release index,17,0.9776660000006814,99991,100000,release-index,false
+100000,dense-slice,static requirement index,17,0.5169999999998254,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,17,0.973374999999578,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,17,0.5201669999987644,2,100000,requirement-index,true
+100000,dense-slice,single-pass scan,18,0.9909160000006523,100000,100000,full-scan,false
+100000,dense-slice,release index,18,1.0050840000003518,99991,100000,release-index,false
+100000,dense-slice,static requirement index,18,0.6297919999997248,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,18,1.1677500000005239,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,18,0.5217090000005555,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,18,0.3945000000003347,0,100000,reference,false
+100000,dense-slice,release index,19,1.09900000000016,99991,100000,release-index,false
+100000,dense-slice,static requirement index,19,0.5154160000001866,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,19,0.9692080000004353,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,19,0.5112910000007105,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,19,0.389166999999361,0,100000,reference,false
+100000,dense-slice,single-pass scan,19,0.9662499999994907,100000,100000,full-scan,false
+100000,dense-slice,static requirement index,20,0.512124999999287,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,20,0.9694170000002487,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,20,0.5102499999993597,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,20,0.3934580000004644,0,100000,reference,false
+100000,dense-slice,single-pass scan,20,0.9737089999998716,100000,100000,full-scan,false
+100000,dense-slice,release index,20,0.967000000000553,99991,100000,release-index,false
+100000,dense-slice,frozen optimizer,21,0.9636250000003201,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,21,0.5157920000001468,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,21,0.39279200000055425,0,100000,reference,false
+100000,dense-slice,single-pass scan,21,0.9683749999985594,100000,100000,full-scan,false
+100000,dense-slice,release index,21,0.9704579999997804,99991,100000,release-index,false
+100000,dense-slice,static requirement index,21,0.5125840000000608,2,100000,requirement-index,false
+100000,dense-slice,adaptive optimizer,22,0.5166669999998703,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,22,0.39495800000076997,0,100000,reference,false
+100000,dense-slice,single-pass scan,22,0.9675420000003214,100000,100000,full-scan,false
+100000,dense-slice,release index,22,0.970499999999447,99991,100000,release-index,false
+100000,dense-slice,static requirement index,22,0.5110829999994166,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,22,0.9747499999994034,100000,100000,full-scan,false
+100000,dense-slice,standalone oracle,23,0.39308299999902374,0,100000,reference,false
+100000,dense-slice,single-pass scan,23,1.1033339999994496,100000,100000,full-scan,false
+100000,dense-slice,release index,23,1.0985829999990528,99991,100000,release-index,false
+100000,dense-slice,static requirement index,23,0.5097079999995913,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,23,0.9627919999984442,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,23,0.5097499999992579,2,100000,requirement-index,true
+100000,dense-slice,single-pass scan,24,0.9619579999998678,100000,100000,full-scan,false
+100000,dense-slice,release index,24,0.9874170000002778,99991,100000,release-index,false
+100000,dense-slice,static requirement index,24,0.5070840000007593,2,100000,requirement-index,false
+100000,dense-slice,frozen optimizer,24,0.9717500000006112,100000,100000,full-scan,false
+100000,dense-slice,adaptive optimizer,24,0.5111250000009022,2,100000,requirement-index,true
+100000,dense-slice,standalone oracle,24,0.4720840000009048,0,100000,reference,false
+100000,sparse-wide,single-pass scan,0,3.3582079999996495,100000,900000,full-scan,false
+100000,sparse-wide,release index,0,3.218417000000045,12,900000,release-index,false
+100000,sparse-wide,static requirement index,0,3.399541999999201,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,0,3.73450000000048,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,0,3.5633340000003955,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,0,2.9527500000003783,0,900000,reference,false
+100000,sparse-wide,release index,1,3.7669589999986783,12,900000,release-index,false
+100000,sparse-wide,static requirement index,1,4.73450000000048,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,1,3.779333000000406,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,1,3.399875000000975,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,1,2.614166999999725,0,900000,reference,false
+100000,sparse-wide,single-pass scan,1,3.6549159999995027,100000,900000,full-scan,false
+100000,sparse-wide,static requirement index,2,3.3846659999999247,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,2,3.832291000000623,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,2,3.4594579999993584,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,2,2.685583000000406,0,900000,reference,false
+100000,sparse-wide,single-pass scan,2,3.669167000000016,100000,900000,full-scan,false
+100000,sparse-wide,release index,2,3.375208000001294,12,900000,release-index,false
+100000,sparse-wide,frozen optimizer,3,3.6789999999982683,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,3,3.3345830000016576,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,3,2.6025840000002063,0,900000,reference,false
+100000,sparse-wide,single-pass scan,3,3.669540999999299,100000,900000,full-scan,false
+100000,sparse-wide,release index,3,3.388915999999881,12,900000,release-index,false
+100000,sparse-wide,static requirement index,3,3.3461669999996957,12,900000,requirement-index,false
+100000,sparse-wide,adaptive optimizer,4,3.3762919999990118,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,4,2.6427499999990687,0,900000,reference,false
+100000,sparse-wide,single-pass scan,4,3.7045839999991586,100000,900000,full-scan,false
+100000,sparse-wide,release index,4,3.4069170000002487,12,900000,release-index,false
+100000,sparse-wide,static requirement index,4,3.5095000000001164,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,4,3.6051250000000437,100000,900000,full-scan,false
+100000,sparse-wide,standalone oracle,5,2.5788750000010623,0,900000,reference,false
+100000,sparse-wide,single-pass scan,5,3.6688329999997222,100000,900000,full-scan,false
+100000,sparse-wide,release index,5,3.4682919999995647,12,900000,release-index,false
+100000,sparse-wide,static requirement index,5,3.348207999999431,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,5,3.7125409999989643,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,5,3.371166999999332,12,900000,release-index,true
+100000,sparse-wide,single-pass scan,6,3.659583999999086,100000,900000,full-scan,false
+100000,sparse-wide,release index,6,3.468957999999475,12,900000,release-index,false
+100000,sparse-wide,static requirement index,6,3.4069999999992433,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,6,3.7242499999993015,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,6,3.4677080000001297,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,6,2.7557079999987764,0,900000,reference,false
+100000,sparse-wide,release index,7,3.4489169999997102,12,900000,release-index,false
+100000,sparse-wide,static requirement index,7,3.530166000000463,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,7,3.7165420000001177,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,7,3.5880830000005517,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,7,2.7892920000012964,0,900000,reference,false
+100000,sparse-wide,single-pass scan,7,3.7670409999991534,100000,900000,full-scan,false
+100000,sparse-wide,static requirement index,8,3.4916659999998956,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,8,3.8494160000009288,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,8,3.544832999999926,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,8,2.7835829999985435,0,900000,reference,false
+100000,sparse-wide,single-pass scan,8,4.166917000000467,100000,900000,full-scan,false
+100000,sparse-wide,release index,8,3.5386250000010477,12,900000,release-index,false
+100000,sparse-wide,frozen optimizer,9,3.7156249999989086,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,9,3.3199170000007143,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,9,2.5930829999997513,0,900000,reference,false
+100000,sparse-wide,single-pass scan,9,3.5979170000009617,100000,900000,full-scan,false
+100000,sparse-wide,release index,9,3.345374999998967,12,900000,release-index,false
+100000,sparse-wide,static requirement index,9,3.4133750000000873,12,900000,requirement-index,false
+100000,sparse-wide,adaptive optimizer,10,3.3215409999993426,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,10,2.652749999999287,0,900000,reference,false
+100000,sparse-wide,single-pass scan,10,3.63012499999968,100000,900000,full-scan,false
+100000,sparse-wide,release index,10,3.288542000000234,12,900000,release-index,false
+100000,sparse-wide,static requirement index,10,3.2701670000005834,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,10,3.588832999999795,100000,900000,full-scan,false
+100000,sparse-wide,standalone oracle,11,2.5941249999996217,0,900000,reference,false
+100000,sparse-wide,single-pass scan,11,3.7076250000009168,100000,900000,full-scan,false
+100000,sparse-wide,release index,11,3.4192500000008295,12,900000,release-index,false
+100000,sparse-wide,static requirement index,11,3.3483329999999114,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,11,3.6704159999990225,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,11,3.4234579999993002,12,900000,release-index,true
+100000,sparse-wide,single-pass scan,12,3.7782920000008744,100000,900000,full-scan,false
+100000,sparse-wide,release index,12,3.482416999999259,12,900000,release-index,false
+100000,sparse-wide,static requirement index,12,3.4375829999989946,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,12,3.835832999999184,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,12,3.4821670000001177,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,12,2.6239999999997963,0,900000,reference,false
+100000,sparse-wide,release index,13,3.3632920000000013,12,900000,release-index,false
+100000,sparse-wide,static requirement index,13,3.3765000000003056,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,13,3.6544579999990674,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,13,3.389000000001033,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,13,2.652291000000332,0,900000,reference,false
+100000,sparse-wide,single-pass scan,13,3.593249999999898,100000,900000,full-scan,false
+100000,sparse-wide,static requirement index,14,3.344874999998865,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,14,3.6390840000003664,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,14,3.2538750000003347,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,14,2.5582090000007156,0,900000,reference,false
+100000,sparse-wide,single-pass scan,14,3.574750000001586,100000,900000,full-scan,false
+100000,sparse-wide,release index,14,3.225292000000991,12,900000,release-index,false
+100000,sparse-wide,frozen optimizer,15,3.4673750000001746,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,15,3.1942500000004657,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,15,2.5387080000000424,0,900000,reference,false
+100000,sparse-wide,single-pass scan,15,3.5155420000010054,100000,900000,full-scan,false
+100000,sparse-wide,release index,15,3.289541999998619,12,900000,release-index,false
+100000,sparse-wide,static requirement index,15,3.296041999999943,12,900000,requirement-index,false
+100000,sparse-wide,adaptive optimizer,16,3.408333000001221,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,16,2.6918340000011085,0,900000,reference,false
+100000,sparse-wide,single-pass scan,16,4.215417000001253,100000,900000,full-scan,false
+100000,sparse-wide,release index,16,3.433375000000524,12,900000,release-index,false
+100000,sparse-wide,static requirement index,16,3.56341699999939,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,16,3.8872080000001006,100000,900000,full-scan,false
+100000,sparse-wide,standalone oracle,17,2.786041999999725,0,900000,reference,false
+100000,sparse-wide,single-pass scan,17,3.9299580000006245,100000,900000,full-scan,false
+100000,sparse-wide,release index,17,3.680167000000438,12,900000,release-index,false
+100000,sparse-wide,static requirement index,17,3.458042000000205,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,17,3.758458000000246,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,17,3.513708000000406,12,900000,release-index,true
+100000,sparse-wide,single-pass scan,18,3.7322089999997843,100000,900000,full-scan,false
+100000,sparse-wide,release index,18,3.3718749999989086,12,900000,release-index,false
+100000,sparse-wide,static requirement index,18,3.33404100000007,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,18,3.670124999998734,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,18,3.9882920000000013,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,18,3.2362909999992553,0,900000,reference,false
+100000,sparse-wide,release index,19,4.188791999999012,12,900000,release-index,false
+100000,sparse-wide,static requirement index,19,4.205458999998882,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,19,3.7306659999994736,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,19,3.4122910000005504,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,19,2.656209000000672,0,900000,reference,false
+100000,sparse-wide,single-pass scan,19,3.5934999999990396,100000,900000,full-scan,false
+100000,sparse-wide,static requirement index,20,3.3002080000005662,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,20,3.6899999999986903,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,20,4.501333000000159,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,20,3.2178750000002765,0,900000,reference,false
+100000,sparse-wide,single-pass scan,20,3.9815829999988637,100000,900000,full-scan,false
+100000,sparse-wide,release index,20,3.5476250000010623,12,900000,release-index,false
+100000,sparse-wide,frozen optimizer,21,3.7832500000004075,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,21,3.5953329999993002,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,21,2.7133750000011787,0,900000,reference,false
+100000,sparse-wide,single-pass scan,21,3.748416999998881,100000,900000,full-scan,false
+100000,sparse-wide,release index,21,3.46258300000045,12,900000,release-index,false
+100000,sparse-wide,static requirement index,21,3.6162079999994603,12,900000,requirement-index,false
+100000,sparse-wide,adaptive optimizer,22,3.6928339999994932,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,22,3.1064580000002024,0,900000,reference,false
+100000,sparse-wide,single-pass scan,22,4.877709000000323,100000,900000,full-scan,false
+100000,sparse-wide,release index,22,3.432457999999315,12,900000,release-index,false
+100000,sparse-wide,static requirement index,22,3.370042000000467,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,22,3.641749999998865,100000,900000,full-scan,false
+100000,sparse-wide,standalone oracle,23,2.6387919999997393,0,900000,reference,false
+100000,sparse-wide,single-pass scan,23,3.715374999999767,100000,900000,full-scan,false
+100000,sparse-wide,release index,23,3.381250000000364,12,900000,release-index,false
+100000,sparse-wide,static requirement index,23,3.4665839999997843,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,23,5.164708000000246,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,23,3.5692499999986467,12,900000,release-index,true
+100000,sparse-wide,single-pass scan,24,3.6856669999997393,100000,900000,full-scan,false
+100000,sparse-wide,release index,24,3.2733339999995223,12,900000,release-index,false
+100000,sparse-wide,static requirement index,24,3.212999999999738,12,900000,requirement-index,false
+100000,sparse-wide,frozen optimizer,24,3.5458339999986492,100000,900000,full-scan,false
+100000,sparse-wide,adaptive optimizer,24,3.2213749999991705,12,900000,release-index,true
+100000,sparse-wide,standalone oracle,24,2.5128330000006827,0,900000,reference,false

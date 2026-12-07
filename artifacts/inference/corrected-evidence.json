@@ -1,0 +1,64 @@
+{
+  "evidence": [
+    {
+      "schemaVersion": 1,
+      "id": "corrected-tail-latency",
+      "release": "patch-cnn-corrected",
+      "device": "macos-arm64-cpu",
+      "requirement": "tail-latency",
+      "artifacts": {
+        "model": "cf290e6aedb919bf222fecf04530acda07e1d9bedd52400399674546dd161c4e",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-corrected",
+      "observation": {
+        "unit": "ms",
+        "statistic": "p95",
+        "value": 1.753583,
+        "samples": 300
+      },
+      "source": {
+        "kind": "measured",
+        "identifier": "Local CPU run 20261202T095248500Z / samples.csv"
+      },
+      "integrity": "272a5a9caa20bf5bf18aec62cf258bbcc657e20b08fba04e81c115db3f22ac80"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "corrected-score-drift",
+      "release": "patch-cnn-corrected",
+      "device": "macos-arm64-cpu",
+      "requirement": "score-drift",
+      "artifacts": {
+        "model": "cf290e6aedb919bf222fecf04530acda07e1d9bedd52400399674546dd161c4e",
+        "firmware": "7c1a5fb72afc0e9d4c305e163b6b08eb1ffab03a6580f0da71daa2c534d31d26",
+        "runtime": "99fe5b3e63ed75e5680a7bfec9f1b41ff7a9ef60567a55c0b67e13df10891334",
+        "commit": "77d543940e54ec4767ef2af717022fb020b05ceb"
+      },
+      "test": "profile-patch-cpu",
+      "testVersion": "onnx-cpu-v1",
+      "policyVersion": "patch-qos-v1",
+      "dataset": "e99ee3ace1223936be6d8dfbe999b3ae95ec61dca860c999a6706e117d64b214",
+      "observedAt": "2026-12-02T09:52:48.500Z",
+      "run": "20261202T095248500Z-corrected",
+      "observation": {
+        "unit": "ratio",
+        "statistic": "max",
+        "value": 0,
+        "samples": 300
+      },
+      "source": {
+        "kind": "measured",
+        "identifier": "Local CPU run 20261202T095248500Z / samples.csv"
+      },
+      "integrity": "30d1c0065e1b9003bd6b50ca4d1b9e695c550fbebde525b6940d3af2fb3ccd25"
+    }
+  ]
+}
